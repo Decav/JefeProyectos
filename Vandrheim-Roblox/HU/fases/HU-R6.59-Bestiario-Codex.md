@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Colección / Progresión / Lore
 **Prioridad:** Media — meta de largo plazo y razón para explorar
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-28; QA/verificación pendiente)
 **Tipo:** Codex/colección + UI (dev)
 **Fase GDD:** Progresión / Mundo / UI
 **Depende de:** R6.53 (coleccionables/POIs), R6.58 (títulos), `EnemyConfig`, `DataService`, `UIService`, `NotificationService`

@@ -1,0 +1,128 @@
+{
+  "animation_name": "frostfang_humanoid_walk_v1",
+  "description": "Natural Nordic warrior walk cycle with balanced arm clearance (R6 Motor6D, 36 frames @ 30fps, 1.20s loop)",
+  "total_frames": 36,
+  "fps": 30,
+  "intensity": "natural",
+  "loop": true,
+  "priority": "Movement",
+  "keyframes": [
+    {
+      "frame": 0,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.06, "z": 0 }, "rotation": { "x": 4, "y": -7, "z": -1.5 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": 5, "z": 1 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 18, "y": -6, "z": 6.5 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 4, "z": -6.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 22, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -20, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 14, "y": -4, "z": 2 } }
+      }
+    },
+    {
+      "frame": 4,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.02, "z": 0 }, "rotation": { "x": 3, "y": -3.5, "z": -0.8 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": 2.5, "z": 0.5 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 11, "y": -6.5, "z": 7 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 6, "y": 4.5, "z": -7 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -9, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 16, "y": -5, "z": 2 } }
+      }
+    },
+    {
+      "frame": 9,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.04, "z": 0 }, "rotation": { "x": 3, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 3, "y": -7, "z": 7.5 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": 5, "z": -7.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 8, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 18, "y": -6, "z": 3 } }
+      }
+    },
+    {
+      "frame": 13,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.02, "z": 0 }, "rotation": { "x": 3, "y": 3.5, "z": 0.8 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": -2.5, "z": -0.5 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -5, "y": -6.5, "z": 7 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -8, "y": 5, "z": -7.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 16, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 20, "y": -7, "z": 2 } }
+      }
+    },
+    {
+      "frame": 18,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.06, "z": 0 }, "rotation": { "x": 4, "y": 7, "z": 1.5 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": -5, "z": -1 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": -6, "z": 6.5 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -14, "y": 5, "z": -7.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -20, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 22, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 22, "y": -8, "z": 2 } }
+      }
+    },
+    {
+      "frame": 22,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.02, "z": 0 }, "rotation": { "x": 3, "y": 3.5, "z": 0.8 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": -2.5, "z": -0.5 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -4, "y": -6.5, "z": 7 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -7, "y": 5, "z": -7 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -9, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 20, "y": -7, "z": 2 } }
+      }
+    },
+    {
+      "frame": 27,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.04, "z": 0 }, "rotation": { "x": 3, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 4, "y": -7, "z": 7.5 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 3, "y": 4.5, "z": -7 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 8, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 17, "y": -5, "z": 2 } }
+      }
+    },
+    {
+      "frame": 31,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.02, "z": 0 }, "rotation": { "x": 3, "y": -3.5, "z": -0.8 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -1, "y": 2.5, "z": 0.5 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": -6.5, "z": 7 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 8, "y": 4, "z": -6.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 16, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 15, "y": -4, "z": 2 } }
+      }
+    },
+    {
+      "frame": 36,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.06, "z": 0 }, "rotation": { "x": 4, "y": -7, "z": -1.5 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -2, "y": 5, "z": 1 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 18, "y": -6, "z": 6.5 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 4, "z": -6.5 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 22, "y": 0, "z": 1 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -20, "y": 0, "z": -1 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 14, "y": -4, "z": 2 } }
+      }
+    }
+  ]
+}

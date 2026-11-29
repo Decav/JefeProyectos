@@ -1,0 +1,63 @@
+{
+  "animation_name": "frostfang_r6_brute_slam_v1",
+  "description": "Heavy two-handed overhead ground slam for Roblox R6 frostfang_brute and frostfang_warlord (38 frames @ 30fps, 1.27s, matches 1.2s telegraph)",
+  "total_frames": 38,
+  "fps": 30,
+  "intensity": "heavy",
+  "loop": false,
+  "priority": "Action",
+  "keyframes": [
+    {
+      "frame": 0,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 16,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.18, "z": 0.12 }, "rotation": { "x": -18, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 150, "y": -10, "z": 12 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 140, "y": 14, "z": -12 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -14, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 20, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 24,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.42, "z": -0.32 }, "rotation": { "x": 35, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -14, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 52, "y": 12, "z": -10 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 45, "y": -14, "z": 10 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 28, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -22, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -35, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 38,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    }
+  ]
+}

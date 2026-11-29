@@ -1,7 +1,7 @@
 # Vandrheim — GDD MVP (Roblox Studio)
 
 > Documento vivo. **Fuente de verdad** para desarrollo en Roblox Studio.
-> Última actualización: 2026-11-21
+> Última actualización: 2026-11-28
 > Decisiones del cuestionario de arquitectura/diseño **integradas y cerradas**.
 
 ---
@@ -29,8 +29,8 @@ pueblo hub → portal → mazmorra (instancia propia) → pisos → boss + cofre
 | Persistencia | DataStoreService (perfil, inventario, talentos, oro, clase) |
 | Clientes | PC + móvil (UI escalable) |
 | Avatar | **Cuerpo R15 Vandrheim Traveler Starter** por defecto (sin armadura) + **cabeza del jugador** + overrides de equipo/clase (R2.2 — implementado; verificación pendiente) |
-| Monetización MVP | Cosmética + **3.er slot de personaje** (Robux); 2 slots gratis; gameplay completable sin Robux |
-| Slots de personaje | **2 por UserId** (MVP gratis); **3.º** desbloqueable con Robux |
+| Monetización MVP | Conveniencia + cosmética; **4 fichas canjeables por Dev Products** (tercer slot, mochila +10, subasta +10, renombre) + revive; **sin Game Passes**; gameplay completable sin Robux (F2P vía oro/trade/subasta) |
+| Slots de personaje | **2 por UserId** gratis; **3.º** con `token_slot3` (Dev Product o compra con oro); el slot es de cuenta |
 | Seguridad | Nunca confiar en el cliente |
 
 ### 2.1 Modelo de mundo (cerrado)
@@ -106,9 +106,9 @@ Place: Pueblo (servidor público)
 | Inventario / stacking | `maxStack` configurable por ítem; pociones hasta 20; equipo 1; **20 slots = 20 pilas ocupadas**; uso/venta descuentan 1 unidad; R6.64 permite fusionar pilas compatibles al soltar/comprar/cargar |
 | Req. nivel ítem | Sí |
 | Creación PJ | **Solo nombre + clase**; cuerpo starter Vandrheim; cabeza del jugador (R2.2 — implementado) |
-| Slots de PJ | **2 gratis** por UserId; **3.º** con Robux |
+| Slots de PJ | **2 gratis** por UserId; **3.º** con `token_slot3` (Robux u oro) |
 | Sexo / pelo / piel custom | **No** en MVP (lo trae el avatar) |
-| Monetización | Cosmética + slot extra; **juego completable sin Robux** (2 PJs bastan) |
+| Monetización | Conveniencia + cosmética con fichas canjeables; **sin pay-to-win**; juego completable sin Robux (2 PJs bastan) |
 | Flexibilidad de alcance | Mantener GDD; **pequeñas mejoras** OK |
 
 ---
@@ -138,7 +138,7 @@ Place: Pueblo (servidor público)
 | Misericordia | Varita (+ escudo opcional) |
 | Cólera | Varita |
 
-**Catálogo de skills:** `SKILLS_CATALOG.md` (diseño canónico v2). 2 básicas/clase + 4/spec (2 por nivel + 2 por talento) = 30 skills; tipos MVP: `Instant`, `GroundAoE`, `Heal`, `Shield` en contenido (`HealAoE`/`Buff` en framework). Árbol WoW (3 ramas) y spellbook: HU-R5.1. Assets visuales: §17.
+**Catálogo de skills:** `SKILLS_CATALOG.md` (diseño canónico vigente, v2.6). 2 básicas/clase + 4/spec (2 por nivel + 2 por talento) = 30 skills; tipos en contenido: `Instant`, `GroundAoE`, `SelfAoE`, `DoT`, `Heal`, `Shield` y `TargetAoE` (R6.46, Ira divina); el framework soporta además `HealAoE` y `Buff`. Árbol WoW (3 ramas) y spellbook: HU-R5.1. Assets visuales: §17.
 
 ### Post-MVP
 
@@ -256,7 +256,7 @@ Volcánica, Viento (mismo Place dungeon con bioma distinto o Places extra).
 | 1 y 2 | **Gratis** (MVP) |
 | 3 | Dev Product repetible `token_slot3`; se desbloquea al canjear la ficha |
 
-- **1 cuenta (UserId) → hasta 2 personajes** sin pagar; opcionalmente 3 con Robux.
+- **1 cuenta (UserId) → hasta 2 personajes** sin pagar; opcionalmente 3 con `token_slot3` (Robux u oro).
 - Cada slot = perfil propio (clase, nombre, nivel, inventario, talentos, oro).
 - Pantalla de selección de personaje al join si ya hay slots ocupados.
 - Borrar un PJ libera el slot (confirmación fuerte).
@@ -289,7 +289,7 @@ Diseño de bosses y roles asume party **2–4** aunque el MVP se juegue solo.
 | | |
 |--|--|
 | Permitido | Cosméticos (skins de arma, auras, títulos visuales, etc.) |
-| Permitido (convenience) | **3.er slot de personaje** (Robux) |
+| Permitido (convenience) | **Fichas canjeables:** `token_slot3`, `token_bag`, `token_auction` y `token_rename` (compra con Robux o con oro; HU-ECONOMIA-04) |
 | Permitido (convenience, decisión PO 2026-10-19) | **Revive 49 Robux** tras 3 resurrecciones gratis por run (HU-R6.28) |
 | Gratis siempre | **2 slots** de personaje + todo el contenido PvE |
 | Prohibido en diseño | Pay-to-win / power / loot mejor de pago |
@@ -365,7 +365,7 @@ StarterGui/
 
 - Place Hub público + Place Dungeon instanciado  
 - Creación: nombre + clase; avatar R15 del jugador  
-- **2 slots de PJ gratis**; 3.º desbloqueable con Robux  
+- **2 slots de PJ gratis**; 3.º desbloqueable con `token_slot3` (Robux u oro)
 
 - 3 clases × 2 specs (una activa) × árbol de talentos de 3 ramas  
 - Skills aprendidas por nivel/talento, 4 skills configurables, auto-attack, TAB + click opcional  
@@ -758,6 +758,20 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 | 2026-11-12 | **Programa Dopamina y mundo aprobado:** HUs R6.54–R6.61 + EST-53 creadas. Incluye juice, mina/diaria, piedras rúnicas, Endless semanal, logros/títulos, Codex, maestría cosmética y eventos de caravana/campamento. Maestría de clase solo cosmética, sin stats. |
 | 2026-11-12 | **Senda del Jotunn implementada (ex Endless) y ajustes creados:** R6.62 (orbes de vida/maná, XP automática por oleada, cash-out azul/morado con pociones grandes y respawn seguro), R6.63 (Puntería/arco 45 studs, aggro con persecución y ranged enemigo máximo 40) y R6.64 (cooldowns separados de pociones + fusión de stacks). |
 | 2026-11-21 | **HU-R6.65 creada — balance de Paladín Castigo:** con especialización activa, Golpe sagrado acumula 3 cargas; la tercera activa **Fe ardiente** durante **15 s** renovables con cada impacto. La conversión es **25% del ATK por carga en Castigo** (75% con 3) y **5% en Protector** (15% con 3), calibrada con la build real de **192 ATK / 50 MATK**. El estado muestra **alas de luz de valquiria** y se pierde al expirar o cambiar de contexto; sin spec no se acumula. |
+| 2026-11-24 | **Iconos de micromenú entregados y registrados:** `Icon_Menu_camera_lock` (`rbxassetid://109768051296013`) e `Icon_Menu_drawer` (`rbxassetid://133130147824614`), con fuentes en `Assets/Source/Design/Micromenu-CameraLock-2026-11-24/` y `Micromenu-Drawer-2026-11-24/`. La HU de integración no está registrada en el proyecto local. |
+| 2026-11-25 | **HU-R6.61 ampliada — facción Colmillo de Escarcha:** las caravanas y campamentos dejan de reutilizar solo enemigos existentes; se agregan 6 templates (merodeador, arponero, chamán, bruto, jefe de guerra y sabueso), carro con HP y saboteadores, tambor de guerra, tope diario y hooks de Codex/logros. |
+| 2026-11-25 | **HU-ESTETICA-54 creada:** modelos y animaciones del Colmillo de Escarcha para R6.61; rig R6/Motor6D, reutilización prioritaria de animaciones existentes, presupuestos y placeholders hasta la entrega de arte final. |
+| 2026-11-27 | **Reporte PO de implementación:** R6.54, R6.55, R6.56, R6.58, R6.61 (base de caravanas/campamentos), R6.62, R6.63 y R6.64 implementadas. Del programa Dopamina solo quedan R6.59 y R6.60; la ampliación Colmillo de Escarcha de R6.61 y R6.65 siguen en RC. |
+| 2026-11-27 | **HU-R6.66 y HU-ESTETICA-55 creadas:** pantalla de carga global con fondos por contexto, logo, barra, tips y Omitir; 3 fondos de mundo + prólogo, Senda y Helada. |
+| 2026-11-27 | **HU-R6.66 implementada y EST-55 entregada (reporte PO):** pantalla de carga global y seis fondos listos; QA de carga/responsive y aprobación visual pendientes. |
+| 2026-11-27 | **HU-R6.65 implementada (reporte PO):** Fe ardiente y alas de valquiria en el build; QA/verificación pendiente. |
+| 2026-11-28 | **Lore y campaña creados (borrador):** `LORE.md` define Vandrheim como décimo reino oculto, la Brasa, el Silencio, el Jotunn guardián y el Colmillo gris; `QUEST_CAMPAIGN.md` define 5 capítulos con **misión principal de mundo + incursión en la Helada**, secundarias y la Torre del Cuerno Roto. Pendiente de aprobación del PO. |
+| 2026-11-28 | **Campaña v0.3:** se separan campaña, secundarias narrativas y diarias; la torre tiene una cadena secundaria (`side_tower_*`) y una actividad semanal posterior; se agregan NPCs con quests y handoffs (Sighard, Brenna, Orm, Tove, Rurik, Halvar, Yrsa). |
+| 2026-11-28 | **Lore y campaña aprobados por el PO:** `LORE.md` y `QUEST_CAMPAIGN.md` quedan como canon de diseño; el siguiente paso es el vertical slice del Capítulo 1. |
+| 2026-11-28 | **HU-R6.67 creada:** vertical slice del Capítulo 1 con Eir, fragmento rúnico, `main_01_primer_eco`, tres runas, dos entradas de lore y handoffs Guía → Eir → Guía/Brenna/Halvar → Eir. |
+| 2026-11-28 | **HU-R6.59 (Codex) implementada (reporte PO):** bestiario, lore y lugares disponibles; QA/verificación pendiente. Solo queda R6.60 del programa Dopamina. |
+| 2026-11-28 | **HU-R6.68 creada:** Torre del Cuerno Roto de 5 pisos en mundo abierto, con enemigos del Colmillo, tambor de guerra, Skall + 2 brutos, cadena secundaria y actividad semanal. |
+| 2026-11-28 | **HU-ESTETICA-56 creada:** arte final opcional de Eir, Brasa Menor, tres runas e iconos de Codex para el vertical slice R6.67; no bloquea la implementación con placeholders. |
 
 ---
 
@@ -781,3 +795,17 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 - **Fuente:** `ASSETS_POLICY.md` (§17). Placeholders hasta que existan los assets reales; reemplazo solo cambiando ids en config.
 - **Transversal:** corre en paralelo con R5–R7; no bloquea gameplay.
 - **Fuera:** crear/riggear animaciones, edición fina de meshes y crear paquetes nuevos de SFX; **VFX con partículas SÍ** (confirmado — ASSETS_POLICY §2/§6); R6.1 integra los sonidos de pisadas ya existentes en `FootstepSystem`.
+
+---
+
+## 22. Lore y campaña
+
+> Estado: **APROBADO POR EL PO (2026-11-28)**. Diseño cerrado; implementación pendiente.
+
+- **Canon de mundo:** [`LORE.md`](./LORE.md). Vandrheim es el **décimo reino oculto**, construido sobre la Décima Raíz; la **Brasa** sella al **Silencio Blanco**; el **Jotunn** es un guardián trágico, no el villano.
+- **Contenido narrativo:** [`QUEST_CAMPAIGN.md`](./QUEST_CAMPAIGN.md). Campaña de cinco capítulos; cada uno tiene una **misión principal de mundo** (Valgard, caminos, Santuario, Paso del Cuerno) y una **incursión en la Helada**. Incluye secundarias de Valgard/Colmillo/Senda/caravana/mina y una **cadena secundaria de la torre**; no son diarias ni campaña.
+- **NPCs con quests:** además del Guía, dan misiones Eir, Sighard, Brenna, Orm, Tove, Halvar, Rurik, Yrsa y el Vigía; los NPCs se mandan entre sí por handoffs (Guía → Eir → Sighard, Halvar → Rurik → Yrsa, etc.).
+- **Facción gris:** el **Colmillo de Escarcha** son exiliados de la Caída; Skall, el Cuerno Roto, es su jefe de guerra y jefe de la torre.
+- **Jugador:** el **Forastero**, portador de memorias que la Brasa recuerda; el prólogo es una memoria de la primera caída, no el presente.
+- **Primer vertical slice:** Capítulo 1 — `intro_helada` + `main_01_primer_eco` + Eir + 3 runas + 5 entradas de Codex; sin sistemas nuevos. **HU:** [`HU-R6.67`](./HU/fases/HU-R6.67-Vertical-Slice-Capitulo-1.md).
+- **Regla:** la campaña da XP/oro/ítems existentes, títulos y Codex; no entrega uniques ni poder exclusivo.

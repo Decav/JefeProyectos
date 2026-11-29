@@ -1,0 +1,76 @@
+{
+  "animation_name": "frostfang_r6_attack_v1",
+  "description": "Heavy downward diagonal weapon cleave for Roblox R6 rig (26 frames @ 30fps, 0.87s one-shot)",
+  "total_frames": 26,
+  "fps": 30,
+  "intensity": "heavy",
+  "loop": false,
+  "priority": "Action",
+  "keyframes": [
+    {
+      "frame": 0,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 7,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.06, "z": 0.1 }, "rotation": { "x": -10, "y": -28, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 6, "y": 22, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 135, "y": -18, "z": 18 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 45, "y": 28, "z": 10 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 15, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 22, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 13,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.22, "z": -0.18 }, "rotation": { "x": 20, "y": 32, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -14, "y": -24, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 52, "y": 24, "z": -16 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -22, "y": -18, "z": -12 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 20, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -18, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -32, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 17,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.15, "z": -0.12 }, "rotation": { "x": 14, "y": 24, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -10, "y": -18, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 36, "y": 16, "z": -10 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": -12, "z": -8 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 14, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -20, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 26,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Arm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Right Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Left Leg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    }
+  ]
+}

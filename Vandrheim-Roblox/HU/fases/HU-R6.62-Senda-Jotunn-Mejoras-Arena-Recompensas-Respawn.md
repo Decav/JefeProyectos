@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Endgame / Retención / Balance de recompensas
 **Prioridad:** Alta — el modo ya está implementado, pero la experiencia de recompensa y muerte no se siente endgame
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** Mejoras de modo existente (dev)
 **Fase GDD:** Endgame / Retención
 **Depende de:** HU-R6.57 (implementada por el dev como **“Senda del Jotunn”**), HU-R6.54 (juice), `EnemyService`, `LootService`, `ProgressionService`, `DataService`, `UIService`, `ItemConfig`

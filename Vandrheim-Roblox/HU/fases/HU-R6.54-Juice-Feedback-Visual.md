@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Feedback / Progresión / Retención
 **Prioridad:** Alta — impacto inmediato en la sensación del juego
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** VFX de feedback (dev, client-side)
 **Fase GDD:** Combate / UI / Progresión
 **Depende de:** R6.8/R6.9 (VFX existentes), eventos existentes de subida de nivel y loot, `SFXConfig` existente, `UITheme`

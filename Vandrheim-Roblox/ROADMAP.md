@@ -2,9 +2,9 @@
 
 **Proyecto:** Vandrheim (Roblox)
 **Dueño:** PM / PO
-**Última actualización:** 2026-11-21
+**Última actualización:** 2026-11-28
 **Fuente de alcance:** `GDD_ROBLOX_MVP.md` §3, §14 y §20
-**Estado:** preparación de beta abierta (decisión PO 2026-10-27)
+**Estado:** beta abierta en curso (reporte PO 2026-11-27)
 
 > Este roadmap ordena el futuro del producto; **no reemplaza el GDD**. Las HUs se crean solo cuando el alcance se aprueba. Las fechas son orientativas y no comprometidas: primero capacidad, después calendario.
 
@@ -33,10 +33,16 @@
 
 **Implementado (reporte PO 2026-11-06), QA pendiente:** R6.49 (mapa/Hub), R6.50 (diaria), R6.51 (tienda rotativa) y R6.52 (NPCs ambientales). La decisión del mapa queda resuelta: el mapa nuevo es el Hub activo.
 
-**Pendiente antes de beta:**
+**Implementado (reporte PO 2026-11-27/28), QA pendiente:** R6.54, R6.55, R6.56, R6.58, R6.59, R6.61 (base de caravanas/campamentos), R6.62, R6.63, R6.64, R6.65 y R6.66. Del programa Dopamina solo queda R6.60; la ampliación Colmillo de Escarcha de R6.61 sigue pendiente de RC/implementación.
+
+**Pendiente durante la beta:**
 
 * R6.47 — QA de audio de Jotunn (fix reportado; confirmar en build).
 * QA de R6.49–R6.52: mapa/Hub, diaria, tienda rotativa y NPCs ambientales.
+* QA/verificación de R6.54–R6.66 (incluye R6.61 base y R6.65) y de la economía ya implementada.
+* Analítica de beta: funnel, retención, economía y crashes.
+* Iteración de onboarding/retención según datos de beta.
+* Producir el vertical slice del Capítulo 1 (HU-R6.67); `LORE.md` y `QUEST_CAMPAIGN.md` ya están aprobados.
 * Performance móvil y pruebas de carga.
 * QA/verificación final de lo implementado.
 * Aprobación final del copy beta (`BETA_COPY.md`), thumbnail/icono y links.
@@ -143,23 +149,45 @@
 
 | Orden | HU | Contenido | Estado |
 |---:|---|---|---|
-| 1 | **R6.54** | Juice visual: level up dorado y loot con partículas; usa SFX existentes | Creada — lista para RC |
-| 2 | **R6.55** | Mina Helada pública, enemigos existentes, vetas y diaria `mine` | Creada — lista para RC |
-| 3 | **R6.56** | Red de piedras rúnicas, naufragio y viaje por 100 de oro | Creada — lista para RC |
+| 1 | **R6.54** | Juice visual: level up dorado y loot con partículas; usa SFX existentes | Implementada (PO 2026-11-27); QA pendiente |
+| 2 | **R6.55** | Mina Helada pública, enemigos existentes, vetas y diaria `mine` | Implementada (PO 2026-11-27); QA pendiente |
+| 3 | **R6.56** | Red de piedras rúnicas, naufragio y viaje por 100 de oro | Implementada (PO 2026-11-27); QA pendiente |
 | 4 | **R6.57** | Senda del Jotunn (ex Endless), oleadas infinitas, récord y leaderboard semanal | Implementada como “Senda del Jotunn”; mejoras en R6.62 |
-| 5 | **R6.58** | Logros y títulos visibles, solo cosméticos | Creada — lista para RC |
-| 6 | **R6.59** | Bestiario/Codex con enemigos, lore y lugares | Creada — lista para RC |
+| 5 | **R6.58** | Logros y títulos visibles, solo cosméticos | Implementada (PO 2026-11-27); QA pendiente |
+| 6 | **R6.59** | Bestiario/Codex con enemigos, lore y lugares | Implementada (PO 2026-11-28); QA pendiente |
 | 7 | **R6.60** | Maestría de clase cosmética, sin poder | Creada — lista para RC |
-| 8 | **R6.61** | Caravanas atacadas y campamentos enemigos | Creada — lista para RC |
-| 9 | **R6.62** | Senda del Jotunn: orbes, XP automática, recompensas endgame y respawn seguro | Creada — lista para RC |
-| 10 | **R6.63** | Cazador a 45 studs, aggro con persecución y rango enemigo máximo 40 | Creada — lista para RC |
-| 11 | **R6.64** | Cooldowns separados de pociones de recuperación y buff, más fusión de stacks | Creada — lista para RC |
-| 12 | **R6.65** | Paladín Castigo: Fe ardiente, alas de valquiria y conversión ATK→MATK | Creada — lista para RC |
+| 8 | **R6.61** | Caravanas atacadas, campamentos y facción Colmillo de Escarcha | Base implementada (PO 2026-11-27); ampliación de facción pendiente de RC |
+| 9 | **R6.62** | Senda del Jotunn: orbes, XP automática, recompensas endgame y respawn seguro | Implementada (PO 2026-11-27); QA pendiente |
+| 10 | **R6.63** | Cazador a 45 studs, aggro con persecución y rango enemigo máximo 40 | Implementada (PO 2026-11-27); QA pendiente |
+| 11 | **R6.64** | Cooldowns separados de pociones de recuperación y buff, más fusión de stacks | Implementada (PO 2026-11-27); QA pendiente |
+| 12 | **R6.65** | Paladín Castigo: Fe ardiente, alas de valquiria y conversión ATK→MATK | Implementada (PO 2026-11-27); QA pendiente |
 | — | **EST-53** | Revisión de modelos de mina, runas, naufragio, eventos y maestría | Creada — lista para revisión |
+| — | **EST-54** | Modelos y animaciones del Colmillo de Escarcha | Creada — lista para diseño |
 
 **Secuencia:** R6.53 (POIs/coleccionables) y R6.54 primero; R6.55/R6.56 en paralelo; R6.57/R6.58 después; R6.59/R6.60 y R6.61 al final. R6.63 y R6.64 pueden ir en paralelo con R6.62. R6.53 es dependencia de R6.55/R6.56/R6.59/R6.61. EST-53 corre en paralelo y no bloquea la lógica.
 
 **Reglas:** sin pay-to-win; leaderboard con recompensas cosméticas; Senda del Jotunn reemplaza la Cámara semanal; el teleport va a la entrada de la dungeon, nunca dentro de una run; los minerales de la mina no se acumulan fuera de la diaria; Puntería/arco del Cazador a 45 studs y enemigos ranged máximo 40; pociones de recuperación y buff con cooldowns separados; fusión de stacks compatibles hasta `maxStack`.
+
+### 3.2.2 Pantallas de carga (aprobado 2026-11-27)
+
+| HU | Contenido | Estado |
+|---|---|---|
+| **R6.66** | Pantalla de carga global con fondos, logo, barra, tips y Omitir | Implementada (PO 2026-11-27); QA pendiente |
+| **EST-55** | Fondos de carga: 3 mundo + prólogo + Senda + Helada | Entregada; QA visual/aprobación pendiente |
+
+### 3.2.3 Lore y campaña (borrador 2026-11-28)
+
+| Documento | Contenido | Estado |
+|---|---|---|
+| **LORE.md** | Canon del décimo reino, la Brasa, el Silencio, el Jotunn, Valgard y el Colmillo | Aprobado por el PO (2026-11-28) |
+| **QUEST_CAMPAIGN.md** | 5 capítulos (mundo + Helada), secundarias narrativas, NPCs/handoffs y Torre del Cuerno Roto | Aprobado por el PO (2026-11-28) |
+| **R6.67** | Vertical slice del Capítulo 1: Eir, fragmento rúnico, `main_01_primer_eco`, 3 runas y 5 entradas de lore | Creada — lista para RC |
+| **R6.68** | Torre del Cuerno Roto: 5 pisos abiertos, tambor, Skall + 2 brutos, cadena secundaria y reset semanal | Creada — lista para RC; depende de R6.61 ampliación y EST-54 |
+| **EST-56** | Arte final de Eir, Brasa Menor, tres runas e iconos de Codex | Creada — lista para diseño; no bloquea R6.67 |
+
+**Primer vertical slice:** Capítulo 1 — `intro_helada` + `main_01_primer_eco` + Eir + 3 runas + 5 entradas de Codex, sin sistemas nuevos.
+
+**Reglas:** la campaña entrega XP/oro/ítems existentes, títulos y Codex; no entrega uniques ni poder exclusivo. La torre es mundo abierto, cooperativa y semanal; no reemplaza la Helada. Las secundarias narrativas (`side_tower_*`, Sighard, Brenna, Orm, Tove, Yrsa, Vigía) no son diarias ni campaña; el Guía no es el único NPC que da misiones.
 
 ### 3.3 v2.0 — Fuego/Lava (primera expansión gratuita)
 

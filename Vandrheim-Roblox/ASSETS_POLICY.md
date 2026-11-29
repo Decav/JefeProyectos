@@ -150,6 +150,46 @@ Se completa a medida que se incorporan assets reales (obligatorio en DoD de HU-A
 | 78430914134815 | Body Skin | Shirt — Tabernero de Valgard Civil (HU-ESTETICA-52) | Producción propia (DesignAgent / EST-52) | Decavii | Uso propio | 2026-11-06 |
 | 135113559315871 | Body Skin | Pants — Tabernero de Valgard Civil (HU-ESTETICA-52) | Producción propia (DesignAgent / EST-52) | Decavii | Uso propio | 2026-11-06 |
 | 85094789083310 | Retrato UI | Portrait_Object_PiedraRunica — Piedra rúnica / Viaje rúnico (HU-R6.56) | Producción propia (DesignAgent) | Decavii | Uso propio | 2026-11-14 |
+| 139361783574337 | Body Skin | Shirt — Merodeador del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 82964376787700 | Body Skin | Pants — Merodeador del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 104119390109061 | Body Skin | Shirt — Arponero del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 79271647387416 | Body Skin | Pants — Arponero del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 134748963094990 | Body Skin | Shirt — Chamán del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 120321983061895 | Body Skin | Pants — Chamán del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 94927800085818 | Body Skin | Shirt — Bruto del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 112902915199762 | Body Skin | Pants — Bruto del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 132249210650188 | Body Skin | Shirt — Jefe de Guerra del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 91404522616668 | Body Skin | Pants — Jefe de Guerra del Colmillo (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 112507942892658 | Decal Facial | Face_Enemy_Barbarian_Fierce (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 75619498443659 | Decal Facial | Face_Enemy_Scout_Cold (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 81935775347377 | Decal Facial | Face_Ally_Warrior_Noble (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 135600150024753 | Decal Facial | Face_Ally_Villager_Friendly (HU-ESTETICA-54) | Producción propia (DesignAgent / EST-54) | Decavii | Uso propio | 2026-11-27 |
+| 109890093399750 | Accesorio Mesh | Casco Merodeador del Colmillo (HU-ESTETICA-54) | Mesh AI / producción propia | Decavii | Uso propio | 2026-11-27 |
+| 91009055427990 | Accesorio Mesh | Casco Arponero del Colmillo (HU-ESTETICA-54) | Mesh AI / producción propia | Decavii | Uso propio | 2026-11-27 |
+| 110538867204752 | Accesorio Mesh | Tocado Chamán del Colmillo (HU-ESTETICA-54) | Mesh AI / producción propia | Decavii | Uso propio | 2026-11-27 |
+| 80757318863597 | Accesorio Mesh | Casco Jefe de Guerra del Colmillo (HU-ESTETICA-54) | Mesh AI / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Raider (`Portrait_Enemy_FrostfangRaider.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Harpooner (`Portrait_Enemy_FrostfangHarpooner.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Shaman (`Portrait_Enemy_FrostfangShaman.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Brute (`Portrait_Enemy_FrostfangBrute.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Warlord (`Portrait_Enemy_FrostfangWarlord.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Retrato UI | Retrato Enemigo Frostfang Hound (`Portrait_Enemy_FrostfangHound.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Mundo 1 Valgard (`Loading_World_01_Valgard.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Mundo 2 Caminos (`Loading_World_02_Caminos.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Mundo 3 Colmillo (`Loading_World_03_Colmillo.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Prologo Caida (`Loading_Prologue_Caida.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Senda del Jotunn (`Loading_Senda_Jotunn.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga La Helada (`Loading_Helada_Dungeon.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
+| Pendiente de subida | Icono Codex | Icono La Brasa de Vandrheim (`Icon_Lore_Brasa.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| Pendiente de subida | Icono Codex | Icono Eir Guardiana de la Brasa (`Icon_Lore_Eir.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| Pendiente de subida | Icono Codex | Icono Runa de la Plaza (`Icon_Lore_Runa_Plaza.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| Pendiente de subida | Icono Codex | Icono Runa de la Forja (`Icon_Lore_Runa_Forja.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| Pendiente de subida | Icono Codex | Icono Runa del Espejo (`Icon_Lore_Runa_Espejo.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 136135567960274 | Ropa R15 | Camisa Eir Guardiana de la Brasa v2 (`eir_keeper_classic_shirt_r15_v2.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 96925817974528 | Ropa R15 | Pantalón Eir Guardiana de la Brasa v2 (`eir_keeper_classic_pants_r15_v2.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 103627784499811 | Decal Facial | Cara Eir Guardiana de la Brasa (`eir_face_v1.png`, 256x256 RGBA) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 138166902626157 | Body Skin | Camisa R6 Eir Guardiana de la Brasa (`eir_keeper_classic_shirt_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 134825706017919 | Body Skin | Pantalón R6 Eir Guardiana de la Brasa (`eir_keeper_classic_pants_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 
 **Actualización 2026-10-22:** el ID registrado corresponde a la versión anterior con fondo negro. El reemplazo transparente aprobado está en `Assets/Icons/UI/Menu/Icon_Menu_nameplates.png`; requiere volver a subirse para que Roblox use la versión nueva.
 

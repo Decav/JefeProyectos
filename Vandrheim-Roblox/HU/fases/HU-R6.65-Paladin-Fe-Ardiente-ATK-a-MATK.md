@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Combate / Balance de clases — Paladín
 **Prioridad:** Alta — Castigo es el DPS más débil de las cuatro specs de daño
-**Estado:** Lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** Ajuste de mecánica y balance (dev)
 **Fase GDD:** Combate / skills (corrección sobre R8a y R8d)
 **Depende de:** HU-R3 (framework de skills), HU-R5.1 (especialización de talentos activa), HU-R8a (Paladín), HU-R8d (bandas de balance), HU-R6.38 (crítico en habilidades), HU-R6.46 (estado actual de skills del Paladín), HU-R6.37 (tooltip y desglose de stats), HU-VFX-02 (lenguaje visual y presupuesto de partículas), `ClassConfig`, `SkillConfig`, `TalentConfig`, `ItemConfig`

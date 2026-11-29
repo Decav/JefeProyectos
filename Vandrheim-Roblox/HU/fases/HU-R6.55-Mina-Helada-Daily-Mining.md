@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Actividades / Retención
 **Prioridad:** Alta — actividad diaria y uso del mapa abierto
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** POI público + minería + variante de diaria (dev)
 **Fase GDD:** Mundo / Hub / Economía
 **Depende de:** HU-R6.49 (mapa/Hub), HU-R6.50 (diaria del Guía), HU-R6.53 (POIs/caminos), `EnemyConfig`/`EnemyService`, `QuestService`, `InventoryService`, `ItemConfig`, `ProximityPrompt`, HU-ESTETICA-53 (vetas/modelos; placeholders permitidos)

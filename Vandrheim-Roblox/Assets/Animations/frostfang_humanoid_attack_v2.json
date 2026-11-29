@@ -1,0 +1,76 @@
+{
+  "animation_name": "frostfang_humanoid_attack_v2",
+  "description": "Variant 2 rising cross-slash attack for frostfang humanoids (R6 Motor6D, 25 frames @ 30fps, 0.83s one-shot)",
+  "total_frames": 25,
+  "fps": 30,
+  "intensity": "heavy",
+  "loop": false,
+  "priority": "Action",
+  "keyframes": [
+    {
+      "frame": 0,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 7,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": -0.18, "z": 0.08 }, "rotation": { "x": 12, "y": 26, "z": 6 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -8, "y": -20, "z": -4 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -25, "y": 28, "z": -30 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 38, "y": -18, "z": 16 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -16, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 18, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 28, "y": 0, "z": -15 } }
+      }
+    },
+    {
+      "frame": 13,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.06, "z": -0.18 }, "rotation": { "x": -10, "y": -32, "z": -6 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 6, "y": 24, "z": 4 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 118, "y": -24, "z": 18 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -22, "y": 15, "z": 14 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 20, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -16, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -25, "y": 0, "z": 18 } }
+      }
+    },
+    {
+      "frame": 17,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.03, "z": -0.12 }, "rotation": { "x": -6, "y": -24, "z": -4 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 4, "y": 18, "z": 2 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 92, "y": -18, "z": 12 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -12, "y": 10, "z": 10 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 14, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -10, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -16, "y": 0, "z": 12 } }
+      }
+    },
+    {
+      "frame": 25,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    }
+  ]
+}

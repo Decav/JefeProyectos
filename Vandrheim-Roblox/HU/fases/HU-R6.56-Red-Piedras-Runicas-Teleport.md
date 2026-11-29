@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Navegación / Economía
 **Prioridad:** Media-Alta — comodidad y flujo entre zonas
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** NPC interactivo + teletransporte + POI (dev)
 **Fase GDD:** Mundo / Hub / Economía
 **Depende de:** HU-R6.49 (mapa/Hub), HU-R6.53 (POIs/caminos), `DialogView`/UI existente, `DataService`, `ProgressionService` (oro), `TeleportService` (solo si se cruza de place), `Workspace.Sounds.sfx_teleport`, HU-ESTETICA-53 (piedras rúnicas y naufragio; placeholders permitidos)

@@ -1,0 +1,63 @@
+{
+  "animation_name": "frostfang_warlord_horn_roar_v1",
+  "description": "Warlord horn rally roar animation for frostfang_warlord (1.40s)",
+  "total_frames": 42,
+  "fps": 30,
+  "intensity": "heroic",
+  "loop": false,
+  "priority": "Action",
+  "keyframes": [
+    {
+      "frame": 0,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 15,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.1, "z": 0.15 }, "rotation": { "x": 22, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 28, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 115, "y": 15, "z": 30 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 95, "y": -25, "z": -15 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -18, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -18, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 15, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 28,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0.08, "z": 0.12 }, "rotation": { "x": 18, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 24, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 110, "y": 12, "z": 28 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 90, "y": -20, "z": -12 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -15, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -15, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 12, "y": 0, "z": 0 } }
+      }
+    },
+    {
+      "frame": 42,
+      "poses": {
+        "HumanoidRootPart": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Torso": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Head": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperArm": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "RightUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "LeftUpperLeg": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+        "Weapon": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } }
+      }
+    }
+  ]
+}

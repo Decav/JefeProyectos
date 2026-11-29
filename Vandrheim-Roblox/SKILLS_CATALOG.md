@@ -14,7 +14,7 @@
    * → **6 skills por spec activa** (2 básicas + 4 de spec); **30 skills en total** (3 clases × 10).
 2. **Barra de 4 slots** + **ventana de habilidades (spellbook)**: todas las skills aprendidas, desde ahí se asignan a la barra (loadout).
 3. **Spec única activa** (GDD §4): solo básicas + skills de su spec. No mezclar specs.
-4. **SkillType MVP:** `Instant`, `GroundAoE`, `SelfAoE`, `Heal`, `Shield` en contenido; framework soporta además `HealAoE` y `Buff` (contenido puede agregarlos en R8).
+4. **SkillType MVP:** `Instant`, `GroundAoE`, `SelfAoE`, `DoT`, `Heal`, `Shield` y `TargetAoE` (R6.46; Ira divina) en contenido; el framework soporta además `HealAoE` y `Buff`.
 5. **AoE — dos mecánicas (v2.1, HU-R6.9):**
    * **`GroundAoE` = zona persistente:** se lanza a un punto del suelo (elegido por el jugador, ≤ `maxCastRange`) y la zona **permanece** durante `zoneDuration`; aplica **daño por tick** (`tickInterval`) a los enemigos dentro (incluidos los que entran después). `damageBase`/`coefficient` son **por tick** (total = por tick × ticks).
    * **`SelfAoE` = alrededor del jugador:** sin elegir punto; el centro es el jugador al momento del cast y golpea **una vez** (burst) a los enemigos dentro de `aoeRadius`.
@@ -239,7 +239,7 @@ Convención: rama → Nodo1 → Nodo2 → Capstone. Tier 2 exige ≥4 puntos + l
 | Ranks | 2 (capstone 1) |
 | Puntos | 1 cada 2 niveles (~10 a lvl 20) |
 | Nodos skill | 1 tier 2 + 1 profundo por spec |
-| Tipos en contenido | Instant, GroundAoE (zona persistente DoT), SelfAoE, Heal, Shield (HealAoE/Buff listos en framework) |
+| Tipos en contenido | Instant, GroundAoE (zona persistente con daño por tick), SelfAoE, DoT, Heal, Shield y TargetAoE (R6.46); HealAoE/Buff listos en framework |
 | Rango Cazador | Puntería/arco 45 studs; Asalto conserva su rango melee |
 | Números | Borrador orientativo; balance final R8 |
 | Naming | IDs `clase_spec_nombre` snake_case inglés; display español |

@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Progresión / Estatus / Retención
 **Prioridad:** Alta — motivación de largo plazo y estatus social
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** Logros + títulos cosméticos (dev)
 **Fase GDD:** Progresión / Social / UI
 **Depende de:** R6.12 (nameplates), R6.31 (notificaciones), R6.57 (Endless), R6.59 (Codex), R6.60 (maestría), R6.61 (eventos), `DataService`, `UIService`

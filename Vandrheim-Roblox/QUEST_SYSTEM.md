@@ -5,6 +5,8 @@
 **Alcance:** framework de misiones + primera quest de onboarding
 **Fuente:** GDD §14 (R10+), decisiones PO 2026-10-27
 **HUs:** `HU/quest/HU-QUEST-01-Sistema-Misiones.md` y `HU/quest/HU-QUEST-02-Onboarding-Quest.md`
+**Contenido narrativo:** `QUEST_CAMPAIGN.md` (campaña, secundarias y torre)
+**Canon:** `LORE.md`
 
 > Este documento define el producto y la UX del sistema. Los contratos técnicos viven en las HUs.
 
@@ -96,7 +98,8 @@ Reglas:
 
 ## 7. NPC y aceptación
 
-* Por ahora, **solo el Guía de la Helada** da misiones.
+* En el MVP actual, solo el Guía de la Helada da la onboarding. El diseño de `QUEST_CAMPAIGN.md` incorpora más NPCs con quests (Eir, Sighard, Brenna, Orm, Tove, Halvar, Rurik, Yrsa, Vigía) y handoffs entre ellos; su implementación requiere HUs propias.
+* Un NPC puede mandar a hablar con otro NPC; el marcador apunta al destino y el Cuaderno actualiza el paso. No se crea un menú nuevo para las cadenas.
 * El Guía está cerca del spawn, visible, con icono de quest y prompt simple; no tiene diálogo ramificado ni tienda.
 * La onboarding arranca automáticamente; el paso 1 es hablar con el Guía y el paso 2 es elegir el arma inicial antes de entrar a la dungeon.
 * **Prólogo (`TUTORIAL-02`):** la misión de cuenta `prologo_caida_vandrheim` se maneja con `prologueStage` y reutiliza el tracker/panel/marcadores. El Guía cierra primero el prólogo y recién después ofrece `intro_helada`; la onboarding no se auto-inicia antes de ese cierre.
@@ -199,7 +202,7 @@ El sistema debe soportar `nextQuestId` desde el día 1 para encadenar misiones s
 **Futuro (no ahora):**
 
 * Quests de piso/hito, ramas, diarias/semanales, repetibles, party compartida, diálogos ramificados, ítems de misión, prerrequisitos complejos, elección de recompensa.
-* El schema queda preparado, pero no se implementa hasta que haya contenido.
+* El schema queda preparado, pero no se implementa hasta que haya contenido. El diseño de contenido vive en `QUEST_CAMPAIGN.md`; su implementación requiere HUs propias.
 
 ---
 

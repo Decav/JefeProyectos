@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Consumibles / Inventario / HUD
 **Prioridad:** Alta — corrige una limitación de combate y una pérdida de espacio en la mochila
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** Ajuste de consumibles + fusión de stacks (dev)
 **Fase GDD:** Ítems / Combate / UI
 **Depende de:** HU-R6.2 (slots Z/X y uso genérico), HU-ITEMS-02 (pociones y buffs), HU-R5.2 (stacking y maxStack), HU-R6.32 (drag & drop), `ItemConfig`, `InventoryService`, HUD de consumibles/cooldown, `NotificationService`

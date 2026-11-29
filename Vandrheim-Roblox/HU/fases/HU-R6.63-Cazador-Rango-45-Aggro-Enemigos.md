@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Combate / Cazador / IA enemiga
 **Prioridad:** Alta — corrige el “poke gratis” y aumenta el rango de Puntería
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (reporte PO 2026-11-27; QA/verificación pendiente)
 **Tipo:** Ajuste de combate/IA (dev)
 **Fase GDD:** Combate / Clases / Enemigos
 **Depende de:** HU-R6.40 (rangos previos de Cazador), HU-R6.19 (IA melee/ranged), HU-R6.41 (LOS), `SkillConfig`, config de ataque básico, `EnemyConfig`, `EnemyService`, `SKILLS_CATALOG`
