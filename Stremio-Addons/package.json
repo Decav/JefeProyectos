@@ -1,0 +1,24 @@
+{
+  "name": "pnp-stremio-dailymotion",
+  "version": "1.0.0",
+  "description": "Stremio addon for Perdona Nuestros Pecados via Dailymotion with native progress sync",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "dailymotion",
+    "yt-dlp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
