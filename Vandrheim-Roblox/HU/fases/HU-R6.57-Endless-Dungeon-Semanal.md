@@ -73,6 +73,7 @@ La campaña de 5 pisos es finita. Esta HU agrega el **Endless de la Helada**, im
   * recompensa de oro/XP,
   * 1 ítem de una pool existente (verde/azul; morado con baja probabilidad),
   * elección de 1 de 3 recompensas (configurable).
+  * **Actualizado por HU-R6.72:** el cash-out suma **“Cobrar y continuar”** sin salir de la run, además de cobrar y salir o seguir sin cobrar.
 * Las recompensas ya reclamadas se conservan si el grupo muere después.
 * Si muere antes de reclamar, no pierde recompensas anteriores ya aseguradas.
 * Sin nuevas monedas; usar oro/XP e ítems existentes.
@@ -258,3 +259,4 @@ La campaña de 5 pisos es finita. Esta HU agrega el **Endless de la Helada**, im
 |---|---|
 | 2026-11-12 | Creación de HU-R6.57: Endless de la Helada con oleadas infinitas, enemigos/jefes existentes, cash-out, récord personal y leaderboard semanal por clase/spec; reemplaza la Cámara semanal. |
 | 2026-11-12 | Implementada por el dev bajo el nombre “Senda del Jotunn” (reporte PO); las mejoras de orbes, XP/recompensas endgame y respawn seguro se separan en HU-R6.62. |
+| 2026-11-30 | Extensión por HU-R6.72: el cash-out de cada 10 oleadas permite cobrar y continuar sin salir; además se comparten los orbes, se agrega la carta “Vida extra” y las cartas porcentuales pasan a 16%. |

@@ -54,7 +54,7 @@ Esta HU corrige esos tres puntos. No cambia la estructura de oleadas, enemigos n
 * Despawn a los 30 s si nadie lo toma.
 * VFX existente; sin audio nuevo.
 * Limpieza al terminar la oleada/run o al cambiar de arena.
-* En party, los orbes son **compartidos**: el primero que los toma recibe la curación; no hay orbe personal por jugador.
+* En party, los orbes son **compartidos**: el primero que los toma recibe la curación; no hay orbe personal por jugador. **Actualizado por HU-R6.72:** el orbe sigue siendo único, pero al tomarlo **todos los miembros vivos de la party** reciben la curación/maná, no solo quien lo toma.
 
 #### 2. XP automática por oleada
 
@@ -263,3 +263,4 @@ Default de recompensa por hito:
 | Fecha | Cambio |
 |---|---|
 | 2026-11-12 | Creación de HU-R6.62: mejoras de Senda del Jotunn (ex Endless) — orbes de vida/maná, XP automática por oleada, cash-out endgame sin blancos/verdes/pociones chicas y respawn seguro con inmunidad y reset de aggro. |
+| 2026-11-30 | Supersedida parcialmente por HU-R6.72: orbes con efecto a toda la party, carta “Vida extra”, cash-out con cobrar y continuar, y cartas de mejora al 16%. El resto de R6.62 sigue vigente. |

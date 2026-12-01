@@ -33,7 +33,7 @@
 
 **Implementado (reporte PO 2026-11-06), QA pendiente:** R6.49 (mapa/Hub), R6.50 (diaria), R6.51 (tienda rotativa) y R6.52 (NPCs ambientales). La decisión del mapa queda resuelta: el mapa nuevo es el Hub activo.
 
-**Implementado (reporte PO 2026-11-27/28), QA pendiente:** R6.54, R6.55, R6.56, R6.58, R6.59, R6.61 (base de caravanas/campamentos), R6.62, R6.63, R6.64, R6.65 y R6.66. Del programa Dopamina solo queda R6.60; la ampliación Colmillo de Escarcha de R6.61 sigue pendiente de RC/implementación.
+**Implementado (reporte PO 2026-11-27/28), QA pendiente:** R6.54, R6.55, R6.56, R6.58, R6.59, R6.62, R6.63, R6.64, R6.65 y R6.66. Del programa Dopamina solo queda R6.60. R6.61 (base + ampliación Colmillo) y R6.67 (vertical slice del Capítulo 1) fueron confirmadas implementadas por el PO el 2026-11-29.
 
 **Pendiente durante la beta:**
 
@@ -42,7 +42,9 @@
 * QA/verificación de R6.54–R6.66 (incluye R6.61 base y R6.65) y de la economía ya implementada.
 * Analítica de beta: funnel, retención, economía y crashes.
 * Iteración de onboarding/retención según datos de beta.
-* Producir el vertical slice del Capítulo 1 (HU-R6.67); `LORE.md` y `QUEST_CAMPAIGN.md` ya están aprobados.
+* Vertical slice del Capítulo 1 (HU-R6.67): implementado (confirmación PO 2026-11-29); queda el arte final de EST-56. `LORE.md` y `QUEST_CAMPAIGN.md` ya están aprobados.
+* Preparar el RC de la Torre del Cuerno Roto (HU-R6.68): desbloqueada y con ubicación fijada por el PO.
+* Mejoras de sistemas R6.69–R6.75 (buffs en HUD, runa/respawn de la mina, diarias del Colmillo y fuegos fatuos, Senda v2, 3 misiones diarias con Tabernero y sets épicos de la torre): creadas y listas para RC; priorizar R6.72 (balance de la Senda) y R6.73/R6.71 (retención diaria), con R6.74/R6.75 como recompensa diaria de la torre.
 * Performance móvil y pruebas de carga.
 * QA/verificación final de lo implementado.
 * Aprobación final del copy beta (`BETA_COPY.md`), thumbnail/icono y links.
@@ -91,10 +93,10 @@
 * QoL de UI, sonidos y feedback.
 * **Sistema de misiones (adelanto de R10+):** `QUEST-01` framework + `QUEST-02` onboarding; implementado y validado funcionalmente (2026-11-04). Ver `QUEST_SYSTEM.md` y `HU/quest/`.
 * **Mapa/Hub (HU-R6.49):** implementado (reporte PO 2026-11-06); QA pendiente. El mapa nuevo es el Hub activo y la decisión del mapa queda resuelta.
-* **Misiones diarias del Guía (HU-R6.50):** implementada (reporte PO 2026-11-06); QA pendiente. Polvo de escarcha (9 drops al 80 %) y cacería (6 enemigos normales, bandas por nivel; 12+ azul); 2 recompensas/día por personaje; abandonar permite reintentar, sin tablón. La racha de inicio de sesión queda como propuesta separada.
+* **Misiones diarias del Tabernero (HU-R6.50 + HU-R6.73):** R6.50 implementada (reporte PO 2026-11-06; QA pendiente); R6.73 define el giver Tabernero y **3 misiones distintas por personaje/día** (antes 2). Polvo de escarcha (9 drops al 80 %) y cacería (6 enemigos normales, bandas por nivel; 12+ azul); abandonar permite reintentar, sin tablón. La racha de inicio de sesión queda como propuesta separada.
 * **Tienda rotativa (HU-R6.51):** implementada (reporte PO 2026-11-06); QA pendiente. Mercader Errante con hasta 10 ítems/día por servidor compartido, 1 azul garantizado, azul extra 20 %, morado 3 % (máx. 1); pool morado limitado a joyería y armas del Jotunn; verdes de armadura/joyería, sin blancos; precios 700/1500/3000.
 * **NPCs ambientales (HU-R6.52):** implementada (reporte PO 2026-11-06); QA pendiente. 8 aldeanos caminando en Valgard + 3 viajeros en los caminos; rutas server-side, sin interacción, sin target ni loot.
-* **Valgard vivo (HU-R6.53 creada):** 9 NPCs nuevos + perro, 5 microescenas, props/audio, 6 POIs en caminos y 8 coleccionables de lore con persistencia por personaje; usa placeholders hasta la aprobación de EST-52.
+* **Valgard vivo (HU-R6.53 implementada, PO 2026-11-29):** 9 NPCs nuevos + perro, 5 microescenas, props/audio, 6 POIs en caminos y 8 coleccionables de lore con persistencia por personaje; usa placeholders hasta la aprobación de EST-52.
 * **Revisión de modelos nuevos (HU-ESTETICA-52 aprobada y entregada):** paquete de 6 NPCs R15 100% body skin, 14 props y 6 POIs en Workspace.TestPlace; niños y perro descartados por PO; fauna pasiva diferida a P1; arte aprobado para integración directa en R6.53.
 * **Bonos del tier azul (2/4 piezas) y joyería:** implementados en ITEMS-07/08 (reporte PO 2026-11-04); QA pendiente. Ver `HU-ITEMS-07` y `HU-ITEMS-08`.
 * **R6.48 PoC de mapa aprobada (2026-11-04):** el mapa de terreno pueblo + Helada ya es el Hub activo mediante HU-R6.49; el pipeline sirve como base de v2. QA de mapa pendiente.
@@ -156,7 +158,7 @@
 | 5 | **R6.58** | Logros y títulos visibles, solo cosméticos | Implementada (PO 2026-11-27); QA pendiente |
 | 6 | **R6.59** | Bestiario/Codex con enemigos, lore y lugares | Implementada (PO 2026-11-28); QA pendiente |
 | 7 | **R6.60** | Maestría de clase cosmética, sin poder | Creada — lista para RC |
-| 8 | **R6.61** | Caravanas atacadas, campamentos y facción Colmillo de Escarcha | Base implementada (PO 2026-11-27); ampliación de facción pendiente de RC |
+| 8 | **R6.61** | Caravanas atacadas, campamentos y facción Colmillo de Escarcha | Implementada (confirmación PO 2026-11-29); QA de campo pendiente de verificación |
 | 9 | **R6.62** | Senda del Jotunn: orbes, XP automática, recompensas endgame y respawn seguro | Implementada (PO 2026-11-27); QA pendiente |
 | 10 | **R6.63** | Cazador a 45 studs, aggro con persecución y rango enemigo máximo 40 | Implementada (PO 2026-11-27); QA pendiente |
 | 11 | **R6.64** | Cooldowns separados de pociones de recuperación y buff, más fusión de stacks | Implementada (PO 2026-11-27); QA pendiente |
@@ -181,13 +183,27 @@
 |---|---|---|
 | **LORE.md** | Canon del décimo reino, la Brasa, el Silencio, el Jotunn, Valgard y el Colmillo | Aprobado por el PO (2026-11-28) |
 | **QUEST_CAMPAIGN.md** | 5 capítulos (mundo + Helada), secundarias narrativas, NPCs/handoffs y Torre del Cuerno Roto | Aprobado por el PO (2026-11-28) |
-| **R6.67** | Vertical slice del Capítulo 1: Eir, fragmento rúnico, `main_01_primer_eco`, 3 runas y 5 entradas de lore | Creada — lista para RC |
-| **R6.68** | Torre del Cuerno Roto: 5 pisos abiertos, tambor, Skall + 2 brutos, cadena secundaria y reset semanal | Creada — lista para RC; depende de R6.61 ampliación y EST-54 |
+| **R6.67** | Vertical slice del Capítulo 1: Eir, fragmento rúnico, `main_01_primer_eco`, 3 runas y 5 entradas de lore | Implementada (confirmación PO 2026-11-29) |
+| **R6.68** | Torre del Cuerno Roto: 5 pisos abiertos, tambor, Skall + 2 brutos, cadena secundaria, reset diario y runa `RunicStone_Tower` | Lista para RC — ubicación fijada por el PO en el marcador (16767, 87.5, 16776); dependencias R6.61 y R6.67 satisfechas; EST-54 con placeholders |
 | **EST-56** | Arte final de Eir, Brasa Menor, tres runas e iconos de Codex | Creada — lista para diseño; no bloquea R6.67 |
 
 **Primer vertical slice:** Capítulo 1 — `intro_helada` + `main_01_primer_eco` + Eir + 3 runas + 5 entradas de Codex, sin sistemas nuevos.
 
-**Reglas:** la campaña entrega XP/oro/ítems existentes, títulos y Codex; no entrega uniques ni poder exclusivo. La torre es mundo abierto, cooperativa y semanal; no reemplaza la Helada. Las secundarias narrativas (`side_tower_*`, Sighard, Brenna, Orm, Tove, Yrsa, Vigía) no son diarias ni campaña; el Guía no es el único NPC que da misiones.
+**Reglas:** la campaña entrega XP/oro/ítems existentes, títulos y Codex; no entrega uniques ni poder exclusivo. La torre es mundo abierto, cooperativa y **diaria**; no reemplaza la Helada. Las secundarias narrativas (`side_tower_*`, Sighard, Brenna, Orm, Tove, Yrsa, Vigía) no son diarias ni campaña; el Guía no es el único NPC que da misiones.
+
+### 3.2.4 Mejoras de sistemas aprobadas (2026-11-30)
+
+| HU | Contenido | Estado |
+|---|---|---|
+| **R6.69** | Zona de buffs del jugador debajo del `PlayerFrame`: iconos, tiempo, stacks, tooltips, overflow y migración de Fe ardiente | Creada — lista para RC |
+| **R6.70** | `RunicStone_Mine` como quinto destino de R6.56 y respawn reforzado de la Mina Helada (14–18 spawns, 18–25 s, tope 20) | Creada — lista para RC |
+| **R6.71** | Tres variantes nuevas de la diaria del Tabernero: `frostfang_hunt` (5 arponeros + 5 merodeadores, o 3 brutos), `frostfang_howl` (8 sabuesos + 3 chamanes) y `wisp_gather` (6 Frascos de fuego fatuo de plantas); Colmillo desde nivel 5+; usa el sistema de R6.73 | Creada — lista para RC |
+| **R6.72** | Senda del Jotunn v2: orbes compartidos a toda la party, carta “Vida extra”, cobrar y continuar cada 10 oleadas y cartas de mejora al 16% | Creada — lista para RC |
+| **R6.73** | Sistema de **3 misiones diarias por personaje** (antes 2) y giver **Tabernero de Valgard**; migración desde R6.50, panel/tracker de 3 y 3 reclamos | Creada — lista para RC |
+| **R6.74** | Set épico **Trofeo del Cuerno Roto** (pecho, pantalón, guantes): universal, BoP, stats fijos con rolls, mayor random ATK/MATK, bonos 2/3 y cofre final diario 60/40 sin smart loot | Creada — lista para RC |
+| **R6.75** | Set épico **Reliquias de los Nueve** (collar + anillo ATK/MATK): universal, tradeable, stats fijos con rolls, bono 2 piezas y cofre del piso 4 diario 60/40 sin smart loot | Creada — lista para RC |
+
+**Reglas:** las diarias son **3 misiones distintas por personaje/día**, ofrecidas por el **Tabernero de Valgard** (R6.73), con una activa a la vez; las variantes de Colmillo están disponibles desde **nivel 5+** (los brutos desde 12+), porque la facción se rebalanceó a ~7–15 y la torre a 12–16; los orbes son un solo objeto con efecto a todos los vivos de la party, no un orbe por jugador; la carta “Vida extra” es personal y suma al contador de R6.28 con tope +3 por run; el cash-out no expulsa a la party al cobrar; las cartas porcentuales duplican su valor (8% → 16%) sin tocar el escalado enemigo; la piedra de la mina reutiliza la red y el anti-abuso de R6.56. **Todos los pisos, cofres y Skall de la torre resetean a diario**; los sets de R6.74/R6.75 son 60% de drop, sin smart loot ni morado garantizado; la armadura es **BoP** y la joyería **tradeable**.
 
 ### 3.3 v2.0 — Fuego/Lava (primera expansión gratuita)
 
@@ -278,3 +294,8 @@
 | 2026-11-12 | **Programa Dopamina y mundo aprobado:** HUs R6.54–R6.61 + EST-53 creadas. Incluye juice, mina/diaria, piedras rúnicas, Endless semanal, logros/títulos, Codex, maestría cosmética y eventos de caravana/campamento. Maestría sin stats por decisión PO. |
 | 2026-11-12 | **Senda del Jotunn implementada (ex Endless) y ajustes creados:** R6.62 (orbes, XP automática, recompensas endgame y respawn seguro), R6.63 (Puntería 45, aggro/chase y ranged enemigo máximo 40) y R6.64 (cooldowns separados de pociones + fusión de stacks). |
 | 2026-11-06 | **HU-ESTETICA-52 aprobada y entregada:** staging completo en Studio (6 NPCs R15, 14 props, 6 POIs); niños y perro descartados por PO; fauna diferida a P1; arte listo para HU-R6.53. |
+| 2026-11-29 | **R6.53 implementada y QA validado por el PO y jugadores:** Valgard vivo cerrado; bugs reportados corregidos. R6.67 desbloqueada para RC. |
+| 2026-11-30 | **HUs R6.69–R6.72 creadas por pedido del PO:** zona de buffs bajo el `PlayerFrame`; `RunicStone_Mine` + respawn reforzado de la Mina; diarias del Colmillo y fuegos fatuos; Senda v2 con orbes compartidos, carta de vida extra, cobro sin salir y cartas al 16%. |
+| 2026-12-01 | **HU-R6.73 creada:** sistema de **3 misiones diarias por personaje** (antes 2) y giver **Tabernero de Valgard**; migración desde R6.50, panel/tracker de 3 y 3 reclamos. |
+| 2026-12-01 | **Ajuste PO (duración):** las cantidades x2.5 se aplican solo a las nuevas diarias del Colmillo (R6.71: `frostfang_hunt` 5+5 o 3 brutos; `frostfang_howl` 8 sabuesos + 3 chamanes). La cacería de la Helada queda en 6. Recompensas sin cambios. |
+| 2026-12-01 | **HU-R6.74/R6.75 creadas:** sets épicos de la torre; **Trofeo del Cuerno Roto** (armadura BoP) y **Reliquias de los Nueve** (joyería tradeable); **todos los pisos y cofres de la torre pasan a reset diario**, 60% set, sin smart loot ni morado garantizado. |

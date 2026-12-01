@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Eventos / Retención
 **Prioridad:** Media-Alta — actividad repeatable en los caminos y nueva facción enemiga
-**Estado:** Base de caravanas/campamentos implementada (reporte PO 2026-11-27; QA/verificación pendiente). La ampliación Colmillo de Escarcha (facciones, enemigos nuevos, EST-54) sigue pendiente de RC e implementación.
+**Estado:** Implementada — base + ampliación Colmillo de Escarcha (confirmación PO 2026-11-29; QA de campo pendiente de verificación documentada)
 **Tipo:** Eventos dinámicos + facción enemiga + campamentos (dev)
 **Fase GDD:** Mundo / Hub / Actividades
 **Depende de:** R6.49 (mapa), R6.53 (POIs/caminos), R6.55 (Mina Helada), R6.50 (diarias), R6.58 (logros/títulos), R6.59 (Codex), `EnemyService`, `EnemyConfig`, `NotificationService`, `DataService`, `WorldEventService`, HU-ESTETICA-53 (props de caravana/campamento), HU-ESTETICA-54 (modelos y animaciones del Colmillo; `HU/estetica/HU-ESTETICA-54-Modelos-Frostfang.md`; placeholders permitidos)
@@ -49,7 +49,9 @@ La HU mantiene dos actividades:
 
 #### Roster nuevo
 
-| Template | Nombre | Nivel | HP | Daño | ATK/MATK | DEF/MDEF | Velocidad | Rango | Intervalo | Rol |
+> **Rebalanceo PO 2026-11-30:** la tabla siguiente conserva los valores **originales** de la primera implementación (niveles 19–22). El contenido se redujo después a un rango aproximado de **7–15** para que no sea endgame; la torre quedó en **12–16**. Los valores vigentes de nivel, HP, daño, XP y loot se leen de `EnemyConfig` en Studio y no se fijan en esta HU.
+
+| Template | Nombre | Nivel original | HP | Daño | ATK/MATK | DEF/MDEF | Velocidad | Rango | Intervalo | Rol |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | `frostfang_raider` | Merodeador del Colmillo | 20 | 900 | 38 | ATK 40 | 18/10 | 14 | 10 | 1.6 s | Melee básico de oleada |
 | `frostfang_harpooner` | Arponero del Colmillo | 20 | 650 | 32 | ATK 35 | 12/12 | 12 | 35 | 2.2 s | Ranged físico, mantiene distancia |
@@ -58,7 +60,7 @@ La HU mantiene dos actividades:
 | `frostfang_warlord` | Jefe de Guerra del Colmillo | 22 | 3800 | 70 | ATK 75 | 35/20 | 12 | 12 | 2.0 s | Jefe de evento con cuerno y golpe de área |
 | `frostfang_hound` | Sabueso del Colmillo | 19 | 500 | 25 | ATK 28 | 8/6 | 18 | 8 | 1.2 s | Melee rápido; reutiliza el lobo de escarcha con arnés |
 
-**Valores iniciales:** las cifras son el punto de partida de balance; el dev puede ajustarlas ±15% en QA sin cambiar mecánicas ni identidad. Los niveles 20–22 asumen jugadores de nivel 18+; los campamentos se ubican en caminos peligrosos, no junto al spawn.
+**Valores iniciales:** las cifras son el punto de partida de balance; el dev puede ajustarlas ±15% en QA sin cambiar mecánicas ni identidad. **Actualización PO 2026-11-30:** el contenido ya no asume nivel 18+; se rebalanceó a un rango aproximado de **7–15** (torre 12–16). Los campamentos se ubican en caminos peligrosos, no junto al spawn.
 
 #### Comportamiento e IA
 
@@ -96,7 +98,7 @@ La HU mantiene dos actividades:
   3. 1 bruto + 2 merodeadores + 1 chamán; **25%** de probabilidad de que el bruto sea reemplazado por el Jefe de Guerra (config).
 * **Carro:** 2500 HP. Cada oleada incluye 1 saboteador que llega al carro y lo golpea (50 de daño cada 2 s) hasta que lo maten o el carro caiga. El saboteador es uno de los merodeadores de la oleada, no un spawn adicional. El carro no ataca.
 * **Flujo:**
-  1. Aviso 30 s antes con ruta aproximada y nivel recomendado 18+.
+  1. Aviso 30 s antes con ruta aproximada y nivel recomendado 10+.
   2. La caravana aparece y avanza por waypoints hasta el punto de emboscada.
   3. Se detiene, se anuncian las oleadas y comienza la defensa.
   4. Si el carro sobrevive a las 3 oleadas, llega al destino y se abre el cofre de caravana.
@@ -152,7 +154,7 @@ La HU mantiene dos actividades:
 
 #### 6. UI y notificaciones
 
-* Aviso de caravana 30 s antes y al inicio usando `NotificationService`; texto con ruta aproximada y nivel recomendado 18+.
+* Aviso de caravana 30 s antes y al inicio usando `NotificationService`; texto con ruta aproximada y nivel recomendado 10+.
 * Barra de vida del carro con `BillboardGui` sobre el carro, visible solo durante el evento; sin ventana nueva.
 * Barra de vida del Jefe de Guerra sobre el modelo, con el estilo de nameplate/boss existente; sin HUD nuevo.
 * Tambor de guerra con `ProximityPrompt` de hold; reutiliza el patrón de minado de R6.55.
@@ -347,4 +349,6 @@ La HU mantiene dos actividades:
 | Fecha | Cambio |
 |---|---|
 | 2026-11-12 | Creación de HU-R6.61: eventos de caravana atacada y campamentos enemigos con enemigos existentes, recompensas acotadas, contribution server-authoritative y sin PvP ni friendly fire. |
-| 2026-11-25 | Ampliación PO: se agrega la facción **Colmillo de Escarcha** con seis enemigos nuevos, carro con HP y saboteadores, tambor de guerra, Jefe de Guerra con cuerno/golpe de área, tope diario, Codex y logros. Se reemplaza la restricción de “sin enemigos nuevos” por templates nuevos sobre la IA existente. |
+| 2026-11-25 | Ampliación PO: se agrega la facción **Colmillo de Escarcha** con seis enemigos nuevos, carro con HP y saboteadores, tambor de guerra, Jefe de Guerra con cuerno/golpe de área, tope diario, Codex y logros. Se reemplaza la restricción de "sin enemigos nuevos" por templates nuevos sobre la IA existente. |
+| 2026-11-29 | **Implementada (confirmación PO):** base de caravanas/campamentos y ampliación Colmillo de Escarcha completas. QA de campo pendiente de verificación documentada. Desbloquea R6.68. |
+| 2026-11-30 | **Rebalanceo de niveles (PO):** el Colmillo se redujo a un rango aproximado de **7–15** y la torre a **12–16** para que no sea contenido endgame. La tabla de roster se conserva como referencia original; los valores vigentes de nivel/HP/daño/XP/loot están en `EnemyConfig`. |

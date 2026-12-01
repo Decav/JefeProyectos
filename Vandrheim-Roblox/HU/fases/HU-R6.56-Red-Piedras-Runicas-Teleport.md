@@ -47,8 +47,12 @@ Cada piedra dialoga y ofrece viajar a las otras dos por **100 de oro** (configur
 | `RunicStone_Village` | `CentralPlaza` de Valgard, cerca del spawn sin bloquearlo | Inicial |
 | `RunicStone_Dungeon` | Entrada/portal de la dungeon en el Santuario | Al acercarse por primera vez |
 | `RunicStone_Shipwreck` | `POI_Naufragio` en `El Espejo Glacial`/`Río Escarchado` | Al acercarse por primera vez |
+| `RunicStone_Tower` | Entrada de la Torre del Cuerno Roto, en el Paso del Cuerno; extensión de HU-R6.68 | Al acercarse por primera vez |
+| `RunicStone_Mine` | Entrada de la Mina Helada; extensión de HU-R6.70 | Al acercarse por primera vez |
 
-* Cada piedra tiene `ProximityPrompt` (E/tap) y un diálogo con las otras dos opciones.
+* **Nota:** `RunicStone_Tower` se implementa con HU-R6.68 y suma un cuarto destino a esta red; `RunicStone_Mine` se implementa con HU-R6.70 y suma el quinto. Ambos usan la misma configuración, diálogo y persistencia.
+
+* Cada piedra tiene `ProximityPrompt` (E/tap) y un diálogo con las demás opciones.
 * La piedra del pueblo arranca descubierta; las otras se descubren al entrar en su radio de descubrimiento.
 * No se puede teletransportar a una piedra no descubierta; la opción aparece bloqueada con “Destino no descubierto”.
 * No crear una piedra dentro de la dungeon ni en el naufragio si el POI no existe; el naufragio es parte de esta HU.
@@ -253,3 +257,5 @@ Cada piedra dialoga y ofrece viajar a las otras dos por **100 de oro** (configur
 |---|---|
 | 2026-11-12 | Creación de HU-R6.56: red de 3 piedras rúnicas con diálogo, descubrimiento persistente, viaje por 100 de oro, naufragio como POI y bloqueo en combate/dungeon/party. |
 | 2026-11-12 | Ajuste PO: se autoriza `Workspace.Sounds.sfx_teleport` (`rbxassetid://80948730666012`) como único SFX nuevo para el teletransporte; el resto del audio debe ser existente. |
+| 2026-11-29 | Extensión por HU-R6.68: se agrega un cuarto destino, `RunicStone_Tower` ("Paso del Cuerno · Torre"), con el mismo diálogo, costo de 100 de oro, descubrimiento, persistencia en `profile.runicStones`, cooldown y anti-abuso. El punto de llegada es la entrada de la torre, nunca su interior. |
+| 2026-11-30 | Extensión por HU-R6.70: se agrega un quinto destino, `RunicStone_Mine` ("Mina Helada"), junto a la entrada de la mina. Misma configuración, costo, descubrimiento, persistencia y anti-abuso; la llegada es un punto seguro frente a la entrada, nunca dentro de la cueva. |

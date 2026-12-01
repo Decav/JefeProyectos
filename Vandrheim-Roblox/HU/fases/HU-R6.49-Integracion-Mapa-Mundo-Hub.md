@@ -10,6 +10,8 @@
 **Componentes observados:** `Workspace` del mapa nuevo, `Workspace.Hub` actual, `SpawnLocation`, `VendorConfig`, `VendorService`, NPCs del pueblo, `MatchmakingUI`, `DungeonService`, `CharacterService`, `DataService`, `Lighting`/`Atmosphere`, `WorldPoC`
 **No modifica:** contenido de la dungeon, prólogo, combate, ítems, economía, reglas de quests ni balance.
 
+> **Vigente 2026-12-01:** el giver de las diarias pasa al Tabernero de Valgard en `HU-R6.73`; esta HU conserva la integración original del Hub.
+
 ---
 
 ### Narrativa (INVEST)

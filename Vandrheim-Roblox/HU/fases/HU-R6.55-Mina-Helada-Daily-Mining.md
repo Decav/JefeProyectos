@@ -10,6 +10,8 @@
 **Componentes observados:** `Río Escarchado`, `El Espejo Glacial`, `Avenida de los Antiguos`, `POI_CuevaHelada`, enemigos existentes, `QuestService`, `InventoryService`, `NotificationService`
 **No modifica:** stats de enemigos, loot base, economía general, balance de clases, dungeon instanciada ni quests existentes.
 
+> **Vigente 2026-12-01:** esta HU refleja la implementación original (Guía, 2 reclamos). El giver Tabernero y las 3 misiones/día viven en `HU-R6.73`; la runa de la mina y el respawn reforzado, en `HU-R6.70`.
+
 ---
 
 ### Narrativa (INVEST)

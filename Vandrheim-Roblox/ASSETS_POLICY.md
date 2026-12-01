@@ -180,16 +180,23 @@ Se completa a medida que se incorporan assets reales (obligatorio en DoD de HU-A
 | Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Prologo Caida (`Loading_Prologue_Caida.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
 | Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga Senda del Jotunn (`Loading_Senda_Jotunn.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
 | Pendiente de subida | Fondo Loading UI | Fondo Pantalla de Carga La Helada (`Loading_Helada_Dungeon.png`, 1280x720 PNG) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-27 |
-| Pendiente de subida | Icono Codex | Icono La Brasa de Vandrheim (`Icon_Lore_Brasa.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
-| Pendiente de subida | Icono Codex | Icono Eir Guardiana de la Brasa (`Icon_Lore_Eir.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
-| Pendiente de subida | Icono Codex | Icono Runa de la Plaza (`Icon_Lore_Runa_Plaza.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
-| Pendiente de subida | Icono Codex | Icono Runa de la Forja (`Icon_Lore_Runa_Forja.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
-| Pendiente de subida | Icono Codex | Icono Runa del Espejo (`Icon_Lore_Runa_Espejo.png`, 512x512 RGBA) | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 137805312828255 | Icono Codex | Icono La Brasa de Vandrheim (`Icon_Lore_Brasa.png`, 512x512 RGBA); CodexConfig lore_brasa_vandrheim | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 88136100751197 | Icono Codex | Icono Eir Guardiana de la Brasa (`Icon_Lore_Eir.png`, 512x512 RGBA); CodexConfig lore_eir_guardiana | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 131056722986735 | Icono Codex | Icono Runa de la Plaza (`Icon_Lore_Runa_Plaza.png`, 512x512 RGBA); CodexConfig lore_rune_plaza | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 104484908755933 | Icono Codex | Icono Runa de la Forja (`Icon_Lore_Runa_Forja.png`, 512x512 RGBA); CodexConfig lore_rune_forge | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
+| 83686812773090 | Icono Codex | Icono Runa del Espejo (`Icon_Lore_Runa_Espejo.png`, 512x512 RGBA); CodexConfig lore_rune_mirror | Generado IA / producción propia | Decavii | Uso propio | 2026-11-28 |
 | 136135567960274 | Ropa R15 | Camisa Eir Guardiana de la Brasa v2 (`eir_keeper_classic_shirt_r15_v2.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 96925817974528 | Ropa R15 | Pantalón Eir Guardiana de la Brasa v2 (`eir_keeper_classic_pants_r15_v2.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 103627784499811 | Decal Facial | Cara Eir Guardiana de la Brasa (`eir_face_v1.png`, 256x256 RGBA) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 138166902626157 | Body Skin | Camisa R6 Eir Guardiana de la Brasa (`eir_keeper_classic_shirt_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 134825706017919 | Body Skin | Pantalón R6 Eir Guardiana de la Brasa (`eir_keeper_classic_pants_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 91687138722636 | Body Skin | Shirt — Rurik, el Superviviente (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
+| 87503220597445 | Body Skin | Pants — Rurik, el Superviviente (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
+| 99273091718639 | Body Skin | Shirt — Yrsa, la Exiliada (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
+| 122825310527373 | Body Skin | Pants — Yrsa, la Exiliada (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
+| 63690008 | Accesorio (pelo) | Pal Hair — pelo de Rurik (rc184), precio 0 | Catálogo de Roblox (InsertService:LoadAsset) | Roblox | Gratuito | 2026-11-29 |
+| 62724852 | Accesorio (pelo) | Kate Hair (Moño castaño) — pelo de Yrsa (rc184), precio 0 | Catálogo de Roblox (InsertService:LoadAsset) | Roblox | Gratuito | 2026-11-29 |
+| 135017360542906 | Decal Facial | Face_Ally_Exile_Female — DESCARTADA por el PO (2026-11-29), sin uso en el juego; Yrsa usa la cara de Eir (103627784499811) | Producción propia (SpecAgent, PowerShell System.Drawing vectorial) | Decavii | Uso propio | 2026-11-29 |
 
 **Actualización 2026-10-22:** el ID registrado corresponde a la versión anterior con fondo negro. El reemplazo transparente aprobado está en `Assets/Icons/UI/Menu/Icon_Menu_nameplates.png`; requiere volver a subirse para que Roblox use la versión nueva.
 

@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Campaña / Lore / Valgard
 **Prioridad:** Alta — primer contenido narrativo del mundo
-**Estado:** Lista para RC
+**Estado:** Implementada (confirmación PO 2026-11-29)
 **Tipo:** Contenido narrativo + quests + NPCs (dev)
 **Fase GDD:** Campaña / Valgard / Codex
 **Depende de:** QUEST-01/02 (framework y onboarding), TUTORIAL-02 (prólogo), R6.53 (Valgard/POIs), R6.58 (títulos, opcional), R6.59 (Codex implementado), R6.66 (tips de carga, opcional), HU-ESTETICA-56 (arte final opcional de Eir/Brasa/runas; placeholders permitidos), `LORE.md` y `QUEST_CAMPAIGN.md` (aprobados 2026-11-28), `NotificationFrame`
@@ -335,3 +335,5 @@ Eventos mínimos:
 |---|---|
 | 2026-11-28 | HU creada para el vertical slice del Capítulo 1: Eir, fragmento rúnico, `main_01_primer_eco`, tres runas, dos entradas de lore y handoffs Guía → Eir → NPCs. |
 | 2026-11-28 | Ajuste por Codex implementado: las tres runas se registran como entradas `lore_rune_*`; el slice entrega cinco entradas de lore y usa `profile.codex.lore` en lugar de un fallback. |
+| 2026-11-29 | **Dependencia R6.53 satisfecha:** el PO confirmó Valgard vivo implementado y el QA validado por PO y jugadores. La HU queda desbloqueada para RC. |
+| 2026-11-29 | **Implementada (confirmación PO):** el vertical slice del Capítulo 1 quedó implementado; R6.68 ya no tiene bloqueo narrativo. |

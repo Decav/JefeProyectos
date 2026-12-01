@@ -9,6 +9,8 @@
 **Depende de:** HU-ESTETICA-55 (`HU/estetica/HU-ESTETICA-55-Pantallas-Carga.md`; 6 fondos), `DungeonConfig`/`PrologueConfig` (place IDs y teleport data), `UITheme`, `NotificationService`, `PrologueClient` (retirar su panel de carga local), `ReplicatedFirst`, `TeleportService`, `ContentProvider`
 **No modifica:** gameplay, combate, economía, teleport data, place IDs, stats, loot, IA ni reglas de negocio.
 
+> **Vigente 2026-12-01:** el tip `tip_world_04` debe apuntar al Tabernero de Valgard según `HU-R6.73`; esta HU conserva el copy original.
+
 ---
 
 ### Narrativa (INVEST)

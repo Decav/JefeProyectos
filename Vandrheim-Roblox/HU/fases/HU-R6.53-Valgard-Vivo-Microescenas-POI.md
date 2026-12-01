@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Hub / Exploración
 **Prioridad:** Media-Alta — percepción de mundo vivo, no bloqueante
-**Estado:** Abierta — lista para RC
+**Estado:** Implementada (confirmación PO 2026-11-29; QA validado por PO y jugadores)
 **Tipo:** Contenido ambiental, POIs y coleccionables (dev)
 **Fase GDD:** Hub / Mundo (post-R6.49/R6.52)
 **Depende de:** HU-R6.49 (mapa/Hub y Valgard), HU-R6.52 (NPCs ambientales y rutas), HU-R6.31 (notificaciones), `AmbientNpcService`, `CollectionService`, `NotificationService`, `InventoryService`, `DataService`, `ASSETS_POLICY`, HU-ESTETICA-52 (modelos finales; placeholders permitidos)
@@ -319,3 +319,5 @@ Reglas:
 |---|---|
 | 2026-11-06 | Creación de HU-R6.53: Capa 1 y 2 de mundo vivo para Valgard y caminos — 9 NPCs + perro, 5 microescenas, props/audio, 6 POIs, 8 coleccionables de lore con persistencia por personaje y 2 encuentros ambientales. |
 | 2026-11-07 | Ajuste PO: descarte de niños y perros. Se fija el alcance en los 6 NPCs y 14 props entregados por diseño en Workspace.TestPlace, con 4 microescenas y 1 solo actor nuevo con pathfinding. |
+| 2026-11-29 | **Implementada y QA validado por el PO y jugadores:** el contenido de Valgard vivo se probó en juego; los bugs reportados quedaron corregidos. Dependencia de R6.67 satisfecha. |
+| 2026-12-01 | **Cambio PO:** el tabernero de `MeadTavern` pasa a ser el giver de las misiones diarias (`QuestGiver_Tavernkeeper`), según **HU-R6.73**, con prompt y diálogo. Si la microescena de taberna necesita un actor ambiental, se evalúa sin duplicar al NPC sin aprobación. |

@@ -1,7 +1,7 @@
 # Vandrheim — GDD MVP (Roblox Studio)
 
 > Documento vivo. **Fuente de verdad** para desarrollo en Roblox Studio.
-> Última actualización: 2026-11-28
+> Última actualización: 2026-12-01
 > Decisiones del cuestionario de arquitectura/diseño **integradas y cerradas**.
 
 ---
@@ -772,6 +772,14 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 | 2026-11-28 | **HU-R6.59 (Codex) implementada (reporte PO):** bestiario, lore y lugares disponibles; QA/verificación pendiente. Solo queda R6.60 del programa Dopamina. |
 | 2026-11-28 | **HU-R6.68 creada:** Torre del Cuerno Roto de 5 pisos en mundo abierto, con enemigos del Colmillo, tambor de guerra, Skall + 2 brutos, cadena secundaria y actividad semanal. |
 | 2026-11-28 | **HU-ESTETICA-56 creada:** arte final opcional de Eir, Brasa Menor, tres runas e iconos de Codex para el vertical slice R6.67; no bloquea la implementación con placeholders. |
+| 2026-11-29 | **R6.53 implementada y QA validado por el PO y jugadores:** Valgard vivo cerrado; bugs reportados corregidos. R6.67 desbloqueada para RC. |
+| 2026-11-29 | **R6.61 confirmada implementada por el PO (base + ampliación Colmillo):** los seis templates y mecánicas de facción están disponibles. R6.68 queda desbloqueada salvo la dependencia declarada de R6.67. |
+| 2026-11-29 | **R6.67 confirmada implementada por el PO:** vertical slice del Capítulo 1 cerrado. R6.68 queda desbloqueada y lista para RC; el arte final de EST-54 puede llegar después con placeholders. |
+| 2026-11-29 | **Ubicación y runa de la torre fijadas por el PO:** HU-R6.68 centra la Torre del Cuerno Roto en el Part marcador `Workspace.Torre por aqui y luego borrar` (8×11×62 en 16767, 87.5, 16776) para ocupar el espacio vacío del Paso del Cuerno, y agrega `RunicStone_Tower` como cuarto destino de la red de piedras rúnicas de R6.56. |
+| 2026-11-30 | **HUs R6.69–R6.72 creadas:** zona de buffs debajo del `PlayerFrame`; `RunicStone_Mine` y respawn reforzado de la Mina Helada; tres diarias nuevas (`frostfang_hunt`, `frostfang_howl` y `wisp_gather`) con el ítem `quest_green_wisp`, Colmillo desde nivel 5+ tras el rebalanceo a ~7–15; y Senda v2 con orbes compartidos a la party, carta “Vida extra”, cash-out con cobrar y continuar y cartas de mejora al 16%. |
+| 2026-12-01 | **HU-R6.73 creada:** las misiones diarias pasan a **3 por personaje/día** (antes 2) y el giver pasa del Guía de la Helada al **Tabernero de Valgard** (`MeadTavern`). El Guía conserva onboarding y quests principales; migración desde R6.50. |
+| 2026-12-01 | **Ajuste PO (duración):** las cantidades x2.5 se aplican solo a las nuevas del Colmillo (`frostfang_hunt` 5 arponeros + 5 merodeadores o 3 brutos; `frostfang_howl` 8 sabuesos + 3 chamanes). La cacería de la Helada queda en 6. Recompensas sin cambios. |
+| 2026-12-01 | **HU-R6.74/R6.75 creadas:** sets épicos de la torre; **Trofeo del Cuerno Roto** (armadura BoP) y **Reliquias de los Nueve** (joyería tradeable); **todos los pisos y cofres de la torre pasan a reset diario**, 60% set, sin smart loot ni morado garantizado. |
 
 ---
 
@@ -783,7 +791,8 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 2. **Preparar la beta abierta:** copy beta en Roblox y Discord, anuncios, analítica, política de datos/compras, known issues y plan de rollback.
 3. **Abrir la beta abierta** y ejecutar el plan de `ROADMAP.md`.
 4. **Cerrar beta → 1.0** cuando se cumplan los criterios de salida definidos en `ROADMAP.md`.
-5. **Después de 1.0:** v2 Fuego/Lava y backlog post-1.0 (profesiones, clases, niveles, biomas, PvP, mundo abierto, oleadas, dificultades, personalización).
+5. **Mejoras de sistemas aprobadas (2026-11-30):** HUs R6.69 (zona de buffs bajo el `PlayerFrame`), R6.70 (`RunicStone_Mine` y respawn de la Mina), R6.71 (tres diarias del Tabernero: Colmillo y fuegos fatuos, desde nivel 5+), R6.72 (Senda v2: orbes compartidos, vida extra, cobro sin salir y cartas al 16%), R6.73 (3 misiones diarias por personaje y giver Tabernero), R6.74 (set épico de armadura de Skall, BoP) y R6.75 (set épico de joyería de la torre, tradeable). Listas para RC; priorizar R6.72 por balance y R6.73/R6.71 por retención.
+6. **Después de 1.0:** v2 Fuego/Lava y backlog post-1.0 (profesiones, clases, niveles, biomas, PvP, mundo abierto, oleadas, dificultades, personalización).
 
 ---
 
@@ -800,11 +809,11 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 
 ## 22. Lore y campaña
 
-> Estado: **APROBADO POR EL PO (2026-11-28)**. Diseño cerrado; implementación pendiente.
+> Estado: **APROBADO POR EL PO (2026-11-28)**. Diseño cerrado; vertical slice del Capítulo 1 implementado (2026-11-29); resto de la campaña pendiente.
 
 - **Canon de mundo:** [`LORE.md`](./LORE.md). Vandrheim es el **décimo reino oculto**, construido sobre la Décima Raíz; la **Brasa** sella al **Silencio Blanco**; el **Jotunn** es un guardián trágico, no el villano.
 - **Contenido narrativo:** [`QUEST_CAMPAIGN.md`](./QUEST_CAMPAIGN.md). Campaña de cinco capítulos; cada uno tiene una **misión principal de mundo** (Valgard, caminos, Santuario, Paso del Cuerno) y una **incursión en la Helada**. Incluye secundarias de Valgard/Colmillo/Senda/caravana/mina y una **cadena secundaria de la torre**; no son diarias ni campaña.
-- **NPCs con quests:** además del Guía, dan misiones Eir, Sighard, Brenna, Orm, Tove, Halvar, Rurik, Yrsa y el Vigía; los NPCs se mandan entre sí por handoffs (Guía → Eir → Sighard, Halvar → Rurik → Yrsa, etc.).
+- **NPCs con quests:** además del Guía, dan misiones Eir, Sighard, Brenna, Orm, Tove, Halvar, Rurik, Yrsa y el Vigía; el **Tabernero de Valgard** es el giver de las misiones diarias. Los NPCs se mandan entre sí por handoffs (Guía → Eir → Sighard, Halvar → Rurik → Yrsa, etc.).
 - **Facción gris:** el **Colmillo de Escarcha** son exiliados de la Caída; Skall, el Cuerno Roto, es su jefe de guerra y jefe de la torre.
 - **Jugador:** el **Forastero**, portador de memorias que la Brasa recuerda; el prólogo es una memoria de la primera caída, no el presente.
 - **Primer vertical slice:** Capítulo 1 — `intro_helada` + `main_01_primer_eco` + Eir + 3 runas + 5 entradas de Codex; sin sistemas nuevos. **HU:** [`HU-R6.67`](./HU/fases/HU-R6.67-Vertical-Slice-Capitulo-1.md).

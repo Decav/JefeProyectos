@@ -32,9 +32,9 @@
 | Campaña principal | `main_` | No | Obligatoria; alterna mundo y Helada |
 | Secundaria narrativa | `side_` | No | Opcional; una vez; lore, NPCs, torre |
 | Diaria / semanal | `daily_` / `weekly_` | Sí | Rotación; no avanza la campaña |
-| Actividad de torre | — | Semanal | Repetible después de la cadena `side_tower_*` |
+| Actividad de torre | - | Diaria | Repetible después de la cadena `side_tower_*` |
 
-**Regla:** una secundaria narrativa no es una diaria. Se completa una vez, cuenta una historia y no se repite. La torre tiene una **cadena secundaria** para conocerla y una **actividad semanal** posterior; no son la misma cosa.
+**Regla:** una secundaria narrativa no es una diaria. Se completa una vez, cuenta una historia y no se repite. La torre tiene una **cadena secundaria** para conocerla y una **actividad diaria** posterior; no son la misma cosa.
 
 | Etapa | Quest ID | Tipo | Nivel | Giver | Lugar |
 |---|---|---:|---:|---|---|
@@ -340,7 +340,7 @@
 
 ### 6.1 Cadena secundaria (no es campaña ni diaria)
 
-La torre tiene una **cadena secundaria narrativa** para que el jugador la conozca, aprenda sus mecánicas y llegue preparado al jefe. Es opcional, se completa una vez y no avanza la campaña principal. No es una misión diaria ni una actividad repetible: la actividad semanal empieza **después** de terminar la cadena.
+La torre tiene una **cadena secundaria narrativa** para que el jugador la conozca, aprenda sus mecánicas y llegue preparado al jefe. Es opcional, se completa una vez y no avanza la campaña principal. No es una misión diaria: la actividad diaria y repetible empieza **después** de terminar la cadena.
 
 **HU de implementación:** `HU/fases/HU-R6.68-Torre-Cuerno-Roto.md`.
 
@@ -359,7 +359,7 @@ La torre tiene una **cadena secundaria narrativa** para que el jugador la conozc
 4. En el piso 4, **Yrsa** cuenta la historia de Skall y por qué el Colmillo construyó la torre.
 5. En el piso 5, el jugador enfrenta a **Skall** con 2 brutos; al final elige qué hacer con el Cuerno (destruirlo o dejarlo para Eir).
 
-**Después de la cadena:** la torre queda como actividad semanal. El jefe y los cofres grandes se reinician semanalmente; los pisos se pueden explorar y ayudar a otros jugadores. La cadena secundaria no se repite.
+**Después de la cadena:** la torre queda como actividad diaria. El jefe y los cofres grandes se reinician diariamente; los pisos se pueden explorar y ayudar a otros jugadores. La cadena secundaria no se repite.
 
 ### 6.2 Estructura de pisos
 
@@ -378,7 +378,7 @@ La torre tiene una **cadena secundaria narrativa** para que el jugador la conozc
 - El tambor del piso 3 invoca refuerzos hasta que se destruye con hold; reutiliza el patrón de R6.61.
 - Skall usa cuerno (invoca 2 merodeadores), golpe de área telegrafiado y 2 brutos de guardia; reutiliza las mecánicas del Jefe de Guerra de R6.61.
 - Cofres por jugador con contribution; sin farmeo infinito.
-- Reset semanal del jefe/cofres grandes; sin moneda nueva.
+- Reset diario del jefe/cofres grandes; sin moneda nueva.
 - Sin PvP ni friendly fire.
 
 ### 6.3 Recompensas
@@ -463,11 +463,11 @@ Los NPCs se mandan entre sí; no todos viven en la plaza ni todos dan la misma q
 | `loreFlags` | table | Runas, ecos, inscripciones, diálogos vistos |
 | `yrsaChoice` | string/nil | `helped` / `exposed` / nil |
 | `towerQuestStage` | number | Cadena de la torre |
-| `towerWeeklyReset` | string | Fecha/epoch del último reset semanal |
+| `towerDailyReset` | string | Fecha/epoch del último reset diario |
 | `sendaBestWave` | number | Mejor oleada para hitos de `side_ecos_senda` |
 | `campaignCompleted` | bool | Epílogo desbloqueado |
 
-**Reglas:** defaults seguros, migración sin pérdida, sin campos obligatorios para perfiles viejos. La campaña es por personaje; el prólogo sigue siendo por cuenta. La torre semanal es por personaje/cuenta según el sistema de loot; definir en el RC.
+**Reglas:** defaults seguros, migración sin pérdida, sin campos obligatorios para perfiles viejos. La campaña es por personaje; el prólogo sigue siendo por cuenta. La torre diaria es por personaje/cuenta según el sistema de loot; definir en el RC.
 
 ---
 
@@ -522,7 +522,7 @@ Los NPCs se mandan entre sí; no todos viven en la plaza ni todos dan la misma q
 3. ¿Yrsa puede unir parte del Colmillo a Valgard en el epílogo, o solo queda como diálogo?
 4. ¿Skall sobrevive a la torre? (recomendado: sí, prisionero/exiliado)
 5. ¿La cadena secundaria de la torre se puede hacer antes del capítulo 4, o se desbloquea recién con la ruta del Cuerno?
-6. ¿La torre resetea semanalmente desde el día 1 o queda permanente y el jefe semanal?
+6. ~~¿La torre resetea semanalmente desde el día 1 o queda permanente y el jefe semanal?~~ **Decidido (PO 2026-12-01): reset diario de pisos 1–5, cofres y jefe.**
 7. ¿La nueva grieta del final se muestra en el epílogo o se reserva para la expansión?
 
 ---
@@ -534,3 +534,4 @@ Los NPCs se mandan entre sí; no todos viven en la plaza ni todos dan la misma q
 | 2026-11-28 | Creación del diseño de campaña v0.1: 5 capítulos, secundarias, torre y reglas de recompensas/flags. |
 | 2026-11-28 | v0.2: la campaña alterna **misión principal de mundo + incursión en la Helada**; se agregan las quests `main_0Xa_*` en Valgard, Santuario, Paso del Cuerno y defensa de la ciudad. |
 | 2026-11-28 | v0.3: se separan campaña, secundarias narrativas y diarias; la torre pasa a cadena secundaria `side_tower_*` + actividad semanal; se agregan quests de Sighard, Brenna, Orm, Tove y los handoffs entre NPCs. |
+| 2026-12-01 | **Reset diario de la torre:** pisos 1–5, cofres y Skall pasan a reset diario; la actividad de torre deja de ser semanal. |

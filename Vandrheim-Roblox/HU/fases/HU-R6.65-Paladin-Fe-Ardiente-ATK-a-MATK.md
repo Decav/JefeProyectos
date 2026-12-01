@@ -188,6 +188,7 @@ La fuente de verdad es la configuración del servidor. El cliente solo presenta 
 ### Presentación y UI
 
 * Añadir un chip compacto de estado en el HUD del jugador (junto al `PlayerFrame`):
+  * **Actualizado por HU-R6.69:** el chip se integra en la nueva zona de buffs debajo del `PlayerFrame`; no debe quedar un chip duplicado.
   * Icono: reutilizar el icono de Golpe sagrado (`Icon_Skill_paladin_holy_strike`), sin generar un asset nuevo.
   * Sin spec activa: el chip no existe.
   * Con spec y 0 cargas: chip oculto, sin hueco fantasma.
@@ -379,3 +380,4 @@ La fuente de verdad es la configuración del servidor. El cliente solo presenta 
 | 2026-11-21 | HU creada a partir del reporte del PO: Castigo es el DPS más débil porque su burst escala MATK mientras la build viable prioriza ATK. Se propone Fe ardiente en Golpe sagrado y se corrigen los supuestos del kit híbrido. |
 | 2026-11-21 | Recalibración con la build real del PO (**192 ATK / 50 MATK**): el 8% inicial solo aportaba ~9% de DPS total. Se sube a **25% por carga en Castigo** (75% con 3) y se deja **5% en Protector** (15% con 3) para no duplicar su sostenibilidad. Bandas de QA: Castigo 22-28%, Protector 4-7%. |
 | 2026-11-21 | Ajuste PO: la mejora se desbloquea solo con especialización de talentos activa, se activa al **tercer Golpe sagrado**, dura **15 s** renovables indefinidamente y añade **alas de luz de valquiria** como VFX de estado. Las cargas 1-2 no convierten. |
+| 2026-11-30 | Extensión por HU-R6.69: el chip de Fe ardiente se integra en la zona de buffs debajo del `PlayerFrame`; se elimina el chip independiente y se conservan cargas, 15 s y tooltip. |

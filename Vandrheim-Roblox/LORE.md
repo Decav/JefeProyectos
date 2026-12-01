@@ -124,7 +124,7 @@ Al final de la campaña, la Grieta no se cierra: solo se estabiliza. Una nueva g
 ### 4.1 Valgard, el Último Hogar
 
 - **La Brasa Menor:** el altar/fuego central del pueblo; sostiene el calor y las runas.
-- **Plaza Central:** el Guía, el mercado, el tablón de misiones.
+- **Plaza Central:** el Guía, el mercado y la taberna del Tabernero (diarias).
 - **Forja y armería:** el herrero y el instructor de talentos.
 - **Puerto/Escalinata del Espejo Glacial:** el acceso al hielo y a la Helada.
 - **Avenida de los Antiguos:** runas y estatuas de los nueve reinos.
@@ -167,7 +167,7 @@ No se visitan en esta fase. Se manifiestan en reliquias, ecos, murales y en los 
 - **Qué quieren:** sobrevivir el próximo invierno y mantener la Brasa.
 - **Cómo ven al jugador:** un forastero útil, pero peligroso; la Brasa lo recuerda.
 - **Figura clave:** Eir, Guardiana de la Brasa.
-- **Voces del pueblo:** el Guía no es el único que da misiones; Eir, Sighard, Brenna, Orm, Tove, Halvar y Yrsa tienen sus propias líneas.
+- **Voces del pueblo:** el Guía no es el único que da misiones; el **Tabernero de Valgard** ofrece las diarias, y Eir, Sighard, Brenna, Orm, Tove, Halvar y Yrsa tienen sus propias líneas.
 - **Conflicto:** necesitan héroes, pero no quieren abrir las puertas a los exiliados.
 
 ### 5.2 El Colmillo de Escarcha
@@ -272,7 +272,7 @@ No se visitan en esta fase. Se manifiestan en reliquias, ecos, murales y en los 
 ## 10. Ganchos de contenido
 
 - **Campaña principal:** cinco capítulos; cada uno tiene una **misión principal en el mundo** (Valgard, caminos, Santuario, Paso del Cuerno) y una **incursión en la Helada**. La historia no vive solo en la dungeon.
-- **Torre del Cuerno Roto:** cadena secundaria narrativa (`side_tower_*`) para conocerla y prepararse + actividad semanal posterior de mundo abierto, cinco pisos y jefe Skall.
+- **Torre del Cuerno Roto:** cadena secundaria narrativa (`side_tower_*`) para conocerla y prepararse + actividad diaria posterior de mundo abierto, cinco pisos y jefe Skall.
 - **Colmillo:** cadena de Yrsa y quests de campamento/caravana.
 - **Valgard:** ruta de runas y memoria; NPCs con historias.
 - **Senda:** Ecos del Jotunn; hitos de oleadas; título.

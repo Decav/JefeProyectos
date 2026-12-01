@@ -3,12 +3,15 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Actividades / Facción Colmillo
 **Prioridad:** Media-Alta — contenido repeatable de mundo y cierre del Colmillo
-**Estado:** Lista para RC — depende de R6.61 (ampliación Colmillo) y EST-54
+**Estado:** Lista para RC — dependencias satisfechas: R6.61 y R6.67 implementadas (2026-11-29); EST-54 admite placeholders.
 **Tipo:** Contenido de mundo abierto + quests secundarias + jefe (dev)
 **Fase GDD:** Mundo / Valgard / Actividades
-**Depende de:** HU-R6.61 **ampliación Colmillo** (enemigos nuevos; bloqueante), HU-ESTETICA-54 (modelos del Colmillo; placeholders permitidos), HU-R6.67 (Eir y base narrativa), HU-R6.59 (Codex), HU-R6.58 (títulos), HU-ESTETICA-53 (props), `WorldEventService`, `EnemyService`, `EnemyConfig`, `NotificationFrame`
+**Depende de:** HU-R6.61 **ampliación Colmillo** (enemigos nuevos; bloqueante), HU-ESTETICA-54 (modelos del Colmillo; placeholders permitidos), HU-R6.67 (Eir y base narrativa), HU-R6.56 (red de piedras rúnicas — cuarto destino), HU-R6.59 (Codex), HU-R6.58 (títulos), HU-ESTETICA-53 (props), `WorldEventService`, `EnemyService`, `EnemyConfig`, `NotificationFrame`
 **No modifica:** combate base, clases, economía general, dungeon instanciada, stats de equipo, loot de la Helada ni mapas existentes.
-**Bloqueo:** no iniciar la implementación hasta que los templates/enemigos del Colmillo estén disponibles; los placeholders de arte no sustituyen la facción ni sus mecánicas.
+
+> **Vigente 2026-12-01:** el cofre final de Skall y el cofre del piso 4 pueden entregar los sets de `HU-R6.74` (Trofeo del Cuerno Roto) y `HU-R6.75` (Reliquias de los Nueve) con 60% de probabilidad, sin morado garantizado ni smart loot. **Todos los pisos 1–5, cofres, puertas, enemigos y Skall resetean a diario**; la torre pasa a actividad diaria.
+
+**Bloqueo:** ninguno: R6.61 y R6.67 están implementadas y los templates/enemigos del Colmillo están disponibles. El arte final de EST-54 puede llegar después con placeholders.
 
 ---
 
@@ -28,20 +31,32 @@
 
 El Colmillo de Escarcha construyó una torre sobre una astilla de la Décima Raíz, en el **Paso del Cuerno**. Robaron reliquias de los nueve reinos para llamar al Jotunn y obligarlo a responder por qué los dejó fuera. En la cima espera **Skall, el Cuerno Roto**, con dos brutos de guardia.
 
-La torre es **mundo abierto, no instanciada**. Se puede entrar caminando, otros jugadores pueden ayudar y los cofres se reparten por contribution. Tiene una **cadena secundaria narrativa** (`side_tower_*`) para conocerla y una **actividad semanal** posterior. No es campaña principal ni misión diaria.
+La torre es **mundo abierto, no instanciada**. Se puede entrar caminando, otros jugadores pueden ayudar y los cofres se reparten por contribution. Tiene una **cadena secundaria narrativa** (`side_tower_*`) para conocerla y una **actividad diaria** posterior. No es campaña principal ni misión diaria.
 
-**Criterio de hecho global:** el jugador puede entrar a la torre, subir cinco pisos, destruir el tambor de guerra, abrir cofres por piso, enfrentar a Skall con dos brutos y recibir recompensas acotadas; la cadena secundaria guía la primera subida; después, la torre queda como actividad semanal con reset; no hay softlocks, leech ni duplicación de recompensas.
+**Criterio de hecho global:** el jugador puede entrar a la torre, subir cinco pisos, destruir el tambor de guerra, abrir cofres por piso, enfrentar a Skall con dos brutos y recibir recompensas acotadas; la cadena secundaria guía la primera subida; después, la torre queda como actividad diaria con reset; no hay softlocks, leech ni duplicación de recompensas.
 
 ---
 
 ### 1. Ubicación y acceso
 
 * **Lugar:** Paso del Cuerno, al norte de Valgard; visible desde los caminos.
-* **Entrada:** caminando, sin teleport ni instancia; un arco/puerta de la torre con `ProximityPrompt` “Entrar”.
-* **Nivel recomendado:** 12+ para los primeros pisos; 15+ para la cima. No bloquear por nivel; advertir con un cartel y una línea de Rurik.
+* **Zona marcada por el PO:** `Workspace.Torre por aqui y luego borrar` — Part temporal de **8×11×62** en **(16767, 87.5, 16776)**. La torre se centra en ese punto, con su eje largo alineado a Z, y puede ocupar el espacio vacío circundante sin invadir caminos, POIs ni el pueblo. Borrar el marcador al terminar la integración. **Ojo:** el Part está con `Anchored = false`; leer la posición en Edit y borrarlo antes de probar, porque en Play cae por gravedad.
+* **Entrada:** caminando, sin instancia; un arco/puerta de la torre con `ProximityPrompt` “Entrar”. La torre no se instancia: la runa lleva a su entrada, no dentro.
+* **Nivel recomendado:** **12–16**; 12+ para los primeros pisos y 16 para la cima. No bloquear por nivel; advertir con un cartel y una línea de Rurik.
 * **Party:** opcional; la torre es pública y cooperativa. Otros jugadores pueden ayudar sin party.
 * **Sin PvP ni friendly fire.**
-* **Reset:** semanal para enemigos, cofres y jefe; las puertas vuelven a cerrarse.
+* **Reset:** diario para enemigos, cofres y jefe; las puertas vuelven a cerrarse.
+* **Runa de teletransporte:** `RunicStone_Tower` junto a la entrada, fuera del footprint de la torre y visible desde el camino. Ver 1.1.
+
+### 1.1 Runa de teletransporte del Paso del Cuerno
+
+* Extiende la red de **HU-R6.56** con un cuarto destino: `RunicStone_Tower`, etiqueta “Paso del Cuerno · Torre”.
+* **Ubicación:** al lado de la entrada de la torre, fuera de su footprint, visible desde el camino y sin bloquear el prompt de entrada.
+* **Descubrimiento:** al acercarse por primera vez; se persiste en `profile.runicStones` con la misma estructura de R6.56.
+* **Viaje:** 100 de oro; mismas validaciones de R6.56 (jugador vivo, fuera de combate, fuera de dungeon/run y no en transición), cooldown de 5 s, VFX de runa existente y `Workspace.Sounds.sfx_teleport`.
+* **Punto de llegada:** un punto seguro frente a la entrada de la torre, nunca dentro de la torre ni en un piso.
+* **Sin sistemas nuevos:** reutiliza diálogo, config, persistencia y anti-abuso de R6.56. Actualizar `DATA_SCHEMA` con el nuevo key.
+* Si el jugador ya está dentro de la torre, la runa no lo teletransporta dentro; el destino es la entrada.
 
 ---
 
@@ -62,7 +77,7 @@ La torre es **mundo abierto, no instanciada**. Se puede entrar caminando, otros 
 * Si el jugador muere, reaparece en la entrada del piso actual; no vuelve al inicio de la torre.
 * Los enemigos no siguen fuera de la torre ni al spawn de Valgard.
 * Los cofres son por jugador y por ciclo; no se pueden abrir dos veces.
-* El piso 5 no se reinicia hasta el reset semanal; si el jugador ya mató a Skall esta semana, no hay segundo cofre final.
+* El piso 5 se reinicia con el reset diario; si el jugador ya mató a Skall hoy, no hay segundo cofre final.
 
 ---
 
@@ -86,7 +101,7 @@ La torre es **mundo abierto, no instanciada**. Se puede entrar caminando, otros 
 * **Golpe de Guerra:** cada 9 s, telegraph circular de 1.2 s, radio 9, daño alto; esquivable.
 * **Enrage:** al 30% de HP, +20% velocidad y daño (configurable).
 * **Sin adds infinitos:** máximo 2 invocados vivos; si ya hay 2, no invoca.
-* **Muerte:** deja el cofre final y un diálogo de cierre (2–3 líneas). No se puede repetir hasta el reset semanal.
+* **Muerte:** deja el cofre final y un diálogo de cierre (2-3 líneas). No se puede repetir hasta el reset diario.
 
 **Textos base:**
 
@@ -115,9 +130,9 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 2. Rurik explica los pisos y el tambor; da marcadores y pistas.
 3. Yrsa explica la historia de Skall antes del piso 4.
 4. En la cima, Skall habla antes del combate; al morir, suelta el cofre y la línea de cierre.
-5. Al terminar la cadena, Rurik/Halvar explican la actividad semanal.
+5. Al terminar la cadena, Rurik/Halvar explican la actividad diaria.
 
-**Después de la cadena:** la torre queda como actividad semanal. No hay más quests de torre; el jugador puede repetir por loot semanal.
+**Después de la cadena:** la torre queda como actividad diaria. No hay más quests de torre; el jugador puede repetir por loot diario.
 
 ---
 
@@ -129,7 +144,7 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 * **Codex:** entradas “La Torre”, “El Cuerno Roto”, “Skall”, “Los exiliados” y “La Brasa” (si no existe).
 * **Sin moneda nueva, sin ítems exclusivos de poder, sin pay-to-win.**
 * **Contribution:** daño, curación y proximidad; sin contribution no hay cofre.
-* **Reset semanal:** cofres y jefe; no se puede reclamar dos veces en la misma semana.
+* **Reset diario:** cofres y jefe; no se puede reclamar dos veces en el mismo día.
 
 ---
 
@@ -139,18 +154,18 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 |---|---|---|
 | `towerQuestStage` | number | Cadena secundaria |
 | `towerFloorCleared` | table | Pisos limpiados con contribution |
-| `towerWeeklyReset` | string | Último reset semanal |
-| `skallDefeated` | bool | Jefe de la semana |
+| `towerDailyReset` | string | Último reset diario |
+| `skallDefeated` | bool | Jefe del día |
 | `towerHornChoice` | string/nil | `destroy` / `keep` al final |
 
 **Reglas:**
 
-* Estado por personaje; reset semanal UTC.
+* Estado por personaje; reset diario UTC.
 * La torre es del servidor; el cliente no abre puertas, cofres ni reclama recompensas.
 * Si el servidor se reinicia, los cofres no reclamados se pierden; no hay grants offline.
 * Si el jugador entra a mitad de un piso, puede ayudar; sin contribution no recibe cofre.
-* Si el jugador ya mató a Skall esta semana, puede ayudar pero no recibe otro cofre final.
-* No se puede farmear el mismo cofre cambiando de servidor dentro de la misma semana.
+* Si el jugador ya mató a Skall hoy, puede ayudar pero no recibe otro cofre final.
+* No se puede farmear el mismo cofre cambiando de servidor dentro del mismo día.
 
 ---
 
@@ -207,7 +222,7 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 * **GIVEN** el jugador habla con Halvar
 * **WHEN** completa `side_tower_01..04`
 * **THEN** recibe las recompensas, el título y las entradas de Codex
-* **AND** la torre queda como actividad semanal
+* **AND** la torre queda como actividad diaria
 
 #### Escenario 6: Contribution y anti-leech
 
@@ -216,9 +231,9 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 * **THEN** no recibe recompensa
 * **AND** no puede reclamar desde fuera de la torre
 
-#### Escenario 7: Reset semanal
+#### Escenario 7: Reset diario
 
-* **GIVEN** un jugador que ya mató a Skall esta semana
+* **GIVEN** un jugador que ya mató a Skall hoy
 * **WHEN** vuelve a subir
 * **THEN** puede ayudar, pero no recibe otro cofre final hasta el reset
 
@@ -228,7 +243,15 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 * **WHEN** el jugador se reconecta, cambia de PJ o juega en party
 * **THEN** el estado personal se conserva y no se duplican recompensas
 
-#### Escenario 9: Móvil y rendimiento
+#### Escenario 9: Runa del Paso del Cuerno
+
+* **GIVEN** un jugador que descubre `RunicStone_Tower` al acercarse a la torre
+* **WHEN** abre su diálogo con 100 de oro, vivo y fuera de combate
+* **THEN** puede viajar a cualquier piedra ya descubierta y llega al punto seguro de la entrada de la torre
+* **AND** la piedra aparece como cuarto destino en la red de R6.56
+* **AND** no puede usarla para entrar dentro de la torre ni a una dungeon activa
+
+#### Escenario 10: Móvil y rendimiento
 
 * **GIVEN** la torre con 4 jugadores
 * **WHEN** se juega en PC y móvil
@@ -241,9 +264,11 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 #### Incluye
 
 * Torre física de 5 pisos en el Paso del Cuerno, mundo abierto.
+* Ubicación fijada por el PO en el marcador `Workspace.Torre por aqui y luego borrar`; se borra el marcador al integrar.
+* `RunicStone_Tower` como cuarto destino de la red de piedras rúnicas de R6.56.
 * Enemigos del Colmillo, tambor de guerra, cofres y Skall con 2 brutos.
-* Cadena secundaria `side_tower_*` y actividad semanal posterior.
-* Recompensas acotadas, contribution, reset semanal y Codex/título.
+* Cadena secundaria `side_tower_*` y actividad diaria posterior.
+* Recompensas acotadas, contribution, reset diario y Codex/título.
 * QA de solo/party, PC/móvil y servidor vacío.
 
 #### No incluye
@@ -258,13 +283,15 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 
 ### 12. Definition of Done (DoD)
 
-* [ ] Torre visible y accesible caminando en el Paso del Cuerno.
+* [ ] Torre visible y accesible caminando en el Paso del Cuerno, centrada en el marcador (16767, 87.5, 16776) y sin invadir caminos, POIs ni el pueblo.
+* [ ] Marcador temporal `Workspace.Torre por aqui y luego borrar` eliminado al terminar la integración.
+* [ ] `RunicStone_Tower` descubierta, persistida y usable como cuarto destino de R6.56, con llegada segura frente a la entrada.
 * [ ] Cinco pisos con enemigos, cofres y puertas que respetan contribution.
 * [ ] Tambor de Guerra funcional con hold, refuerzos e interrupción.
 * [ ] Skall con cuerno, golpe de área, enrage y 2 brutos; sin IA nueva.
 * [ ] Cofre final y títulos/Codex una vez por reset.
 * [ ] Cadena `side_tower_01..04` completa con handoffs Halvar → Rurik → Yrsa.
-* [ ] Reset semanal, anti-leech y persistencia por personaje.
+* [ ] Reset diario, anti-leech y persistencia por personaje.
 * [ ] PC/móvil, solo/party y 4 jugadores sin errores rojos.
 * [ ] El dev prepara el RC desde esta HU antes de programar.
 
@@ -281,3 +308,7 @@ No es campaña principal ni diaria. Es una cadena narrativa opcional que enseña
 | Fecha | Cambio |
 |---|---|
 | 2026-11-28 | HU creada: Torre del Cuerno Roto de 5 pisos, mundo abierto, con enemigos del Colmillo, tambor, Skall + 2 brutos, cadena secundaria y actividad semanal. |
+| 2026-11-29 | **Desbloqueo total:** R6.61 (base + ampliación Colmillo) y R6.67 (vertical slice) confirmadas implementadas por el PO. R6.68 queda lista para RC; solo el arte final de EST-54 puede llegar después con placeholders. |
+| 2026-11-29 | **Ubicación y runa definidas por el PO:** la torre se centra en el Part marcador `Workspace.Torre por aqui y luego borrar` (8×11×62 en 16767, 87.5, 16776; eje largo en Z) para aprovechar el espacio vacío del Paso del Cuerno; se agrega `RunicStone_Tower` como cuarto destino de la red de R6.56. |
+| 2026-11-30 | **Nivel recomendado ajustado (PO):** la torre queda en **12–16** (12+ primeros pisos, 16 cima), en línea con el rebalanceo del Colmillo a 7–15. Ya no es contenido endgame. |
+| 2026-12-01 | **Reset diario:** los pisos 1–5, cofres, puertas, enemigos y Skall pasan de reset semanal a **diario**; la torre deja de ser actividad semanal. Los sets de R6.74/R6.75 se suman a los cofres diarios. |

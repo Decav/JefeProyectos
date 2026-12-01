@@ -343,6 +343,7 @@ Miniatura oficial 16:9 (`1920×1080`, RGB opaco) con avatar estilizado Roblox R1
 | assetId | Tipo | Uso | Archivo local | Creador | rbxassetid |
 |---|---|---|---|---|---|
 | `Icon_Item_iron_ore` | Icono | Mineral de hierro (`iron_ore`, ítem de misión diaria en Mina Helada) | `Assets/Icons/Items/Materials/Icon_Item_iron_ore.png` | Decavii | `rbxassetid://80940376202397` |
+| `Icon_Item_green_wisp_jar` | Icono | Frasco de fuego fatuo (`quest_green_wisp`, diaria `wisp_gather` de HU-R6.71) | `Assets/Icons/Items/Materials/Icon_Item_green_wisp_jar.png` | Aportado por el PO | (pendiente de subida/registro) |
 
 ## MICROMENÚ · BOTÓN DRAWER · 2026-11-24
 

@@ -10,6 +10,8 @@
 **Componentes observados:** Santuario Glacial de los Antiguos, `EnemyConfig`, `EnemyService`, spawns de mundo, `QuestService`, panel/tracker de misiones, `InventoryService`, Guía de la Helada en `ExpeditionGuidePost`
 **No modifica:** combate base, dungeon, prólogo, economía ni balance de clases; extiende quests con una capa diaria.
 
+> **Vigente 2026-12-01:** esta HU refleja la implementación original (Guía, 1 misión activa, 2 reclamos). El cambio a **3 misiones diarias por personaje** y el giver **Tabernero de Valgard** viven en `HU-R6.73`; no reimplementar esta HU para ese cambio.
+
 ---
 
 ### Narrativa (INVEST)
