@@ -780,6 +780,7 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 | 2026-12-01 | **HU-R6.73 creada:** las misiones diarias pasan a **3 por personaje/día** (antes 2) y el giver pasa del Guía de la Helada al **Tabernero de Valgard** (`MeadTavern`). El Guía conserva onboarding y quests principales; migración desde R6.50. |
 | 2026-12-01 | **Ajuste PO (duración):** las cantidades x2.5 se aplican solo a las nuevas del Colmillo (`frostfang_hunt` 5 arponeros + 5 merodeadores o 3 brutos; `frostfang_howl` 8 sabuesos + 3 chamanes). La cacería de la Helada queda en 6. Recompensas sin cambios. |
 | 2026-12-01 | **HU-R6.74/R6.75 creadas:** sets épicos de la torre; **Trofeo del Cuerno Roto** (armadura BoP) y **Reliquias de los Nueve** (joyería tradeable); **todos los pisos y cofres de la torre pasan a reset diario**, 60% set, sin smart loot ni morado garantizado. |
+| 2026-12-01 | **HU-ESTETICA-57 creada:** iconos de joyería de Reliquias de los Nueve y body skin R15 del Trofeo del Cuerno Roto; el Warlord es R6, así que se repinta sobre plantilla R15. Incluye revisión/renombre de los 3 iconos de armadura ya entregados. |
 
 ---
 
@@ -791,7 +792,7 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 2. **Preparar la beta abierta:** copy beta en Roblox y Discord, anuncios, analítica, política de datos/compras, known issues y plan de rollback.
 3. **Abrir la beta abierta** y ejecutar el plan de `ROADMAP.md`.
 4. **Cerrar beta → 1.0** cuando se cumplan los criterios de salida definidos en `ROADMAP.md`.
-5. **Mejoras de sistemas aprobadas (2026-11-30):** HUs R6.69 (zona de buffs bajo el `PlayerFrame`), R6.70 (`RunicStone_Mine` y respawn de la Mina), R6.71 (tres diarias del Tabernero: Colmillo y fuegos fatuos, desde nivel 5+), R6.72 (Senda v2: orbes compartidos, vida extra, cobro sin salir y cartas al 16%), R6.73 (3 misiones diarias por personaje y giver Tabernero), R6.74 (set épico de armadura de Skall, BoP) y R6.75 (set épico de joyería de la torre, tradeable). Listas para RC; priorizar R6.72 por balance y R6.73/R6.71 por retención.
+5. **Mejoras de sistemas aprobadas (2026-11-30):** HUs R6.69 (zona de buffs bajo el `PlayerFrame`), R6.70 (`RunicStone_Mine` y respawn de la Mina), R6.71 (tres diarias del Tabernero: Colmillo y fuegos fatuos, desde nivel 5+), R6.72 (Senda v2: orbes compartidos, vida extra, cobro sin salir y cartas al 16%), R6.73 (3 misiones diarias por personaje y giver Tabernero), R6.74 (set épico de armadura de Skall, BoP), R6.75 (set épico de joyería de la torre, tradeable) y EST-57 (iconos de joyería y body skin R15). Listas para RC/diseño; priorizar R6.72 por balance y R6.73/R6.71 por retención.
 6. **Después de 1.0:** v2 Fuego/Lava y backlog post-1.0 (profesiones, clases, niveles, biomas, PvP, mundo abierto, oleadas, dificultades, personalización).
 
 ---

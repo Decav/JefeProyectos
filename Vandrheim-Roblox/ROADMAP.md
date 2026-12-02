@@ -44,7 +44,7 @@
 * Iteración de onboarding/retención según datos de beta.
 * Vertical slice del Capítulo 1 (HU-R6.67): implementado (confirmación PO 2026-11-29); queda el arte final de EST-56. `LORE.md` y `QUEST_CAMPAIGN.md` ya están aprobados.
 * Preparar el RC de la Torre del Cuerno Roto (HU-R6.68): desbloqueada y con ubicación fijada por el PO.
-* Mejoras de sistemas R6.69–R6.75 (buffs en HUD, runa/respawn de la mina, diarias del Colmillo y fuegos fatuos, Senda v2, 3 misiones diarias con Tabernero y sets épicos de la torre): creadas y listas para RC; priorizar R6.72 (balance de la Senda) y R6.73/R6.71 (retención diaria), con R6.74/R6.75 como recompensa diaria de la torre.
+* Mejoras de sistemas R6.69–R6.75 (buffs en HUD, runa/respawn de la mina, diarias del Colmillo y fuegos fatuos, Senda v2, 3 misiones diarias con Tabernero y sets épicos de la torre): creadas y listas para RC; priorizar R6.72 (balance de la Senda) y R6.73/R6.71 (retención diaria), con R6.74/R6.75 como recompensa diaria de la torre. **EST-57** cubre los iconos de joyería y el body skin R15 de esos sets.
 * Performance móvil y pruebas de carga.
 * QA/verificación final de lo implementado.
 * Aprobación final del copy beta (`BETA_COPY.md`), thumbnail/icono y links.
@@ -202,6 +202,7 @@
 | **R6.73** | Sistema de **3 misiones diarias por personaje** (antes 2) y giver **Tabernero de Valgard**; migración desde R6.50, panel/tracker de 3 y 3 reclamos | Creada — lista para RC |
 | **R6.74** | Set épico **Trofeo del Cuerno Roto** (pecho, pantalón, guantes): universal, BoP, stats fijos con rolls, mayor random ATK/MATK, bonos 2/3 y cofre final diario 60/40 sin smart loot | Creada — lista para RC |
 | **R6.75** | Set épico **Reliquias de los Nueve** (collar + anillo ATK/MATK): universal, tradeable, stats fijos con rolls, bono 2 piezas y cofre del piso 4 diario 60/40 sin smart loot | Creada — lista para RC |
+| **EST-57** | Iconos de joyería (collar, anillo ATK/MATK) y body skin R15 (shirt + pants) del Trofeo del Cuerno Roto; revisión de los 3 iconos de armadura ya entregados | Creada — lista para diseño |
 
 **Reglas:** las diarias son **3 misiones distintas por personaje/día**, ofrecidas por el **Tabernero de Valgard** (R6.73), con una activa a la vez; las variantes de Colmillo están disponibles desde **nivel 5+** (los brutos desde 12+), porque la facción se rebalanceó a ~7–15 y la torre a 12–16; los orbes son un solo objeto con efecto a todos los vivos de la party, no un orbe por jugador; la carta “Vida extra” es personal y suma al contador de R6.28 con tope +3 por run; el cash-out no expulsa a la party al cobrar; las cartas porcentuales duplican su valor (8% → 16%) sin tocar el escalado enemigo; la piedra de la mina reutiliza la red y el anti-abuso de R6.56. **Todos los pisos, cofres y Skall de la torre resetean a diario**; los sets de R6.74/R6.75 son 60% de drop, sin smart loot ni morado garantizado; la armadura es **BoP** y la joyería **tradeable**.
 
@@ -299,3 +300,4 @@
 | 2026-12-01 | **HU-R6.73 creada:** sistema de **3 misiones diarias por personaje** (antes 2) y giver **Tabernero de Valgard**; migración desde R6.50, panel/tracker de 3 y 3 reclamos. |
 | 2026-12-01 | **Ajuste PO (duración):** las cantidades x2.5 se aplican solo a las nuevas diarias del Colmillo (R6.71: `frostfang_hunt` 5+5 o 3 brutos; `frostfang_howl` 8 sabuesos + 3 chamanes). La cacería de la Helada queda en 6. Recompensas sin cambios. |
 | 2026-12-01 | **HU-R6.74/R6.75 creadas:** sets épicos de la torre; **Trofeo del Cuerno Roto** (armadura BoP) y **Reliquias de los Nueve** (joyería tradeable); **todos los pisos y cofres de la torre pasan a reset diario**, 60% set, sin smart loot ni morado garantizado. |
+| 2026-12-01 | **HU-ESTETICA-57 creada:** iconos de joyería de Reliquias de los Nueve y body skin R15 del Trofeo del Cuerno Roto; el Warlord es R6, así que se repinta sobre plantilla R15. Incluye revisión/renombre de los 3 iconos de armadura ya entregados. |
