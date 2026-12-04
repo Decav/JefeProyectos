@@ -61,3 +61,50 @@ Short original instrumental fantasy reward stinger. Magical crystal bells, harp,
 soft high strings and a warm ascending resolution. Feels like opening a valuable
 dungeon chest. Bright but elegant, 8–12 seconds, immediate musical impact, clean
 ending, no vocals, no lyrics, no spoken words.
+
+Music_OpenWorld_Valgard
+
+Original instrumental open-world exploration soundtrack for a dark fantasy
+MMORPG, for the roads and wilds outside a small northern settlement. Cold air,
+long sightlines and the feeling of leaving the last warm fire behind: hopeful
+but exposed, lonely without being desolate. Low sustained strings, wandering
+fiddle, plucked nyckelharpa, wooden flute, soft frame drum and low toms, felt
+piano, distant goat-horn calls, sparse wind and snow ambience. The same subtle
+three-note Vandrheim motif stated openly and left unresolved, carried by horn
+and answered by fiddle. Steady walking pace, no combat push, no huge climax,
+unobtrusive across long sessions. 72 BPM, 3–4 minutes, loop-friendly ending
+that connects naturally to the beginning, no fade-out, no vocals, no lyrics,
+no spoken words, no modern drums, no jump scares, no imitation of existing
+games or artists.
+
+Music_Senda_Jotunn
+
+Original instrumental ritual soundtrack for a dark fantasy MMORPG, for a dream
+trial entered through a ruined sanctuary. The player walks inside the memory of
+an ancient ice guardian: vast, slow and mournful, threatening without
+aggression, intimate without comfort. Sub-bass drone, deep frame drums with a
+slow heartbeat pulse, bowed metal, singing bowls, bone flute, detuned wordless
+male choir and a distant female echo, reversed reverb swells, ice cracks and
+whispering air. The same three-note Vandrheim motif appears fragmented and
+slowed, as if half-remembered, never completed. Half-time feel, long evolving
+layers that hold tension across many waves without turning into a boss theme,
+leaving room for combat SFX and reward chimes. 84 BPM, 3–4 minutes, loop-friendly
+ending that connects naturally to the beginning, no fade-out, no vocals, no
+lyrics, no spoken words, no modern drums, no jump scares, no triumphant
+resolution, no imitation of existing games or artists.
+
+Music_Tower_Cuerno_Roto
+
+Original instrumental combat soundtrack for a dark fantasy MMORPG, for an
+open-world tower built from relics stolen from nine kingdoms and climbed by
+exiled raiders. Defiant, bitter and driving, never triumphant. Hard hand drums
+and dry anvil strikes in the midrange, no continuous war drum groove and no big
+sub impacts, so gameplay cues stay audible; cracked bronze horn as a breathy
+sustained texture rather than a signal call, sharp bowed strings, low brass,
+plucked nyckelharpa and fragments of foreign scales. The same subtle three-note
+Vandrheim motif is played on borrowed instruments, as if the tower tried to
+remember a song that is not its own. Controlled intensity that holds through a
+full ascent, no intro fanfare, no cinematic climax. 100 BPM, 3–4 minutes,
+loop-friendly ending that connects naturally to the beginning, no fade-out,
+no vocals, no lyrics, no spoken words, no modern drums, no jump scares, no
+imitation of existing games or artists.
