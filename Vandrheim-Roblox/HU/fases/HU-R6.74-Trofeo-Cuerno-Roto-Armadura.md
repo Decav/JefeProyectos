@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Items / Torre del Cuerno Roto / Recompensa diaria
 **Prioridad:** Alta — recompensa principal de Skall y motivo de retorno diario
-**Estado:** Creada — lista para RC
+**Estado:** Lista para RC — iconos y body skin IDs registrados
 **Tipo:** Set épico + loot de jefe (dev)
 **Fase GDD:** Items / Endgame / Torre
 **Depende de:** HU-R6.68 (torre, Skall y cofre final), `InventoryService`, `ItemConfig`, `LootService`, `DataService`, `SET_BONUSES`, `NotificationService`
@@ -50,6 +50,22 @@ Todas las piezas son **épicas**, levelReq **12**, `setId = "tower_horn"` y **Bo
 | `tower_horn_chest` | Pecho del Cuerno Roto | MaxHP 40 ±5 · DEF 10 ±2 | **ATK 10 ±2 o MATK 10 ±2** (random) | CRIT 5% ±2% |
 | `tower_horn_legs` | Pantalón del Cuerno Roto | MaxHP 30 ±4 · MDEF 8 ±2 | **ATK 10 ±2 o MATK 10 ±2** (random) | MaxMP 10 ±3 |
 | `tower_horn_gloves` | Guantes del Cuerno Roto | MaxHP 20 ±3 · DEF 6 ±1 | **ATK 10 ±2 o MATK 10 ±2** (random) | CRIT 5% ±2% |
+
+**Iconos registrados (EST-57):**
+
+| Template | iconId |
+|---|---|
+| `tower_horn_chest` | `rbxassetid://85430968642698` |
+| `tower_horn_gloves` | `rbxassetid://116775661928490` |
+| `tower_horn_legs` | `rbxassetid://83979970244191` |
+
+**Visual R15 (EST-57):**
+
+* `tower_horn_chest` aplica la camisa R15 `rbxassetid://119959578259450` (`tower_horn_classic_shirt_r15_v4`) cuando está equipado.
+* `tower_horn_legs` aplica el pantalón R15 `rbxassetid://120164500692142` (`tower_horn_classic_pants_r15_v4`) cuando está equipado.
+* `tower_horn_gloves` no tiene malla/textura propia: las mangas de la camisa representan los guantes. Si el PO quiere un visual de guantes independiente, requiere una pieza de arte adicional; documentarlo en el RC.
+* Aplicar/restaurar el body skin desde `EquipmentVisualService` al equipar/desequipar; no aplicar la textura R6 del Frostfang Warlord sobre R15.
+* Probar con las 3 clases y un rig R15 real (UV 585×559, máscara alfa, costuras).
 
 Reglas:
 
@@ -205,7 +221,8 @@ setAffixRule = {
 * Bonos 2/3 piezas.
 * Cofre final diario con 60% de set, 40% loot normal, sin smart loot.
 * BoP y anti-abuso.
-* QA PC/móvil y regresión.
+* Iconos registrados y body skin R15 del set (camisa/pantalón); guantes sin malla propia documentados.
+* QA PC/móvil, R15 real y regresión.
 
 #### No incluye
 
@@ -226,7 +243,9 @@ setAffixRule = {
 * [ ] Cofre final diario con 60% de set, 40% loot normal y duplicados posibles.
 * [ ] BoP aplicado; trade/venta/subasta bloqueados.
 * [ ] Sin doble claim por rejoin/servidor; mochila llena no pierde la tirada.
-* [ ] QA PC/móvil y regresión de torre/economía.
+* [ ] `iconId` de las 3 piezas y body skin R15 aplicado/restaurado al equipar/desequipar.
+* [ ] Guantes sin malla propia documentados; si el PO pide visual propio, queda como arte adicional.
+* [ ] QA PC/móvil, R15 real y regresión de torre/economía.
 * [ ] El dev prepara el RC desde esta HU antes de programar (DEV_PROMPT).
 
 ---

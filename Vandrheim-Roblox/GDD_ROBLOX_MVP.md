@@ -781,6 +781,7 @@ Ver `HU/fases/HU-R2-Creacion-Personaje-Slots.md`. Resumen: 2 slots gratis; 3.º 
 | 2026-12-01 | **Ajuste PO (duración):** las cantidades x2.5 se aplican solo a las nuevas del Colmillo (`frostfang_hunt` 5 arponeros + 5 merodeadores o 3 brutos; `frostfang_howl` 8 sabuesos + 3 chamanes). La cacería de la Helada queda en 6. Recompensas sin cambios. |
 | 2026-12-01 | **HU-R6.74/R6.75 creadas:** sets épicos de la torre; **Trofeo del Cuerno Roto** (armadura BoP) y **Reliquias de los Nueve** (joyería tradeable); **todos los pisos y cofres de la torre pasan a reset diario**, 60% set, sin smart loot ni morado garantizado. |
 | 2026-12-01 | **HU-ESTETICA-57 creada:** iconos de joyería de Reliquias de los Nueve y body skin R15 del Trofeo del Cuerno Roto; el Warlord es R6, así que se repinta sobre plantilla R15. Incluye revisión/renombre de los 3 iconos de armadura ya entregados. |
+| 2026-12-02 | **EST-57 entregada e IDs registrados:** 6 iconos (3 armadura, 3 joyería) y body skin R15 del Trofeo del Cuerno Roto subidos a Roblox; IDs en ASSETS_LIST/ASSETS_POLICY. R6.74/R6.75 quedan listas para RC con arte final. |
 
 ---
 

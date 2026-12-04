@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Assets / Items / Torre del Cuerno Roto
 **Prioridad:** Alta — arte final para los sets épicos de la torre
-**Estado:** Creada — lista para diseño
+**Estado:** Completada — entrega del diseñador; IDs registrados; QA visual pendiente
 **Tipo:** Producción de iconos y body skin (diseñador; sin código de gameplay)
 **Fase GDD:** Items / Endgame / Torre
 **Depende de:** HU-R6.74 (set de armadura Trofeo del Cuerno Roto), HU-R6.75 (set de joyería Reliquias de los Nueve), HU-ESTETICA-54 (referencia visual del Frostfang Warlord), `skills/roblox-r15-body-skins/SKILL.md`, `ASSETS_POLICY.md`, plantillas R15 de `Assets/Clothing/EST-07/`, aprobación del PO sobre los 3 iconos de armadura ya entregados
@@ -90,6 +90,19 @@ Reglas:
   * registrar en `ASSETS_POLICY.md` cuando se suban a Roblox (el dev/PO aporta los `rbxassetid`).
 * No rehacerlos salvo que el PO pida ajustes; esta HU los toma como referencia para joyería y body skin.
 
+#### 3.1 IDs registrados (2026-12-02)
+
+| Asset | rbxassetid |
+|---|---|
+| `Icon_Item_tower_horn_chest` | `rbxassetid://85430968642698` |
+| `Icon_Item_tower_horn_gloves` | `rbxassetid://116775661928490` |
+| `Icon_Item_tower_horn_legs` | `rbxassetid://83979970244191` |
+| `Icon_Item_relic_nine_collar` | `rbxassetid://106736343991425` |
+| `Icon_Item_relic_nine_ring_atk` | `rbxassetid://125645384466323` |
+| `Icon_Item_relic_nine_ring_matk` | `rbxassetid://108047019730486` |
+| `tower_horn_classic_shirt_r15_v4` | `rbxassetid://119959578259450` |
+| `tower_horn_classic_pants_r15_v4` | `rbxassetid://120164500692142` |
+
 #### 4. Referencias y restricciones
 
 * Leer `skills/roblox-r15-body-skins/SKILL.md` antes de pintar.
@@ -103,7 +116,7 @@ Reglas:
 * No generar arte desde cero con IA sin control de UV; si se usa una herramienta generativa, reaplicar la máscara y validar cada píxel alfa.
 * No subir a Roblox ni integrar en Studio sin autorización explícita.
 * No modificar `ItemConfig`, HUs, código, economía ni assets aprobados.
-* Mantener los archivos nuevos en `Assets/Temp/` o en el área de diseño asignada hasta la aprobación.
+* Los archivos nuevos quedaron en `Assets/Temp/` hasta la aprobación final; los IDs ya están registrados y los iconos de armadura están en su carpeta final.
 
 ---
 

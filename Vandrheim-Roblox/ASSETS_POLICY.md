@@ -190,6 +190,14 @@ Se completa a medida que se incorporan assets reales (obligatorio en DoD de HU-A
 | 103627784499811 | Decal Facial | Cara Eir Guardiana de la Brasa (`eir_face_v1.png`, 256x256 RGBA) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 138166902626157 | Body Skin | Camisa R6 Eir Guardiana de la Brasa (`eir_keeper_classic_shirt_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
 | 134825706017919 | Body Skin | Pantalón R6 Eir Guardiana de la Brasa (`eir_keeper_classic_pants_r6_v1.png`, 585x559) | Diseño propio | Decavii | Uso propio | 2026-11-29 |
+| 119959578259450 | Body Skin | Shirt R15 Trofeo del Cuerno Roto (`tower_horn_classic_shirt_r15_v4.png`, 585x559, HU-ESTETICA-57) | Diseño propio | Decavii | Uso propio | 2026-12-02 |
+| 120164500692142 | Body Skin | Pants R15 Trofeo del Cuerno Roto (`tower_horn_classic_pants_r15_v4.png`, 585x559, HU-ESTETICA-57) | Diseño propio | Decavii | Uso propio | 2026-12-02 |
+| 85430968642698 | Icono Ítem | Pecho del Cuerno Roto (`Icon_Item_tower_horn_chest.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
+| 116775661928490 | Icono Ítem | Guantes del Cuerno Roto (`Icon_Item_tower_horn_gloves.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
+| 83979970244191 | Icono Ítem | Pantalón del Cuerno Roto (`Icon_Item_tower_horn_legs.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
+| 106736343991425 | Icono Ítem | Gargantilla de los Nueve (`Icon_Item_relic_nine_collar.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
+| 125645384466323 | Icono Ítem | Anillo del Filo Nueve ATK (`Icon_Item_relic_nine_ring_atk.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
+| 108047019730486 | Icono Ítem | Anillo del Sello Nueve MATK (`Icon_Item_relic_nine_ring_matk.png`, 512x512 RGBA, HU-ESTETICA-57) | Generado IA / producción propia | Decavii | Uso propio | 2026-12-02 |
 | 91687138722636 | Body Skin | Shirt — Rurik, el Superviviente (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
 | 87503220597445 | Body Skin | Pants — Rurik, el Superviviente (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |
 | 99273091718639 | Body Skin | Shirt — Yrsa, la Exiliada (rc184, HU-R6.68) | Producción propia (BuilderAgent, PowerShell System.Drawing, 585x559) | Decavii | Uso propio | 2026-11-29 |

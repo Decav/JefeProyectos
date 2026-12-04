@@ -1,4 +1,4 @@
-Eres un artista de iconos para un MMO de fantasía medieval (estilo WoW/Diablo).
+﻿Eres un artista de iconos para un MMO de fantasía medieval (estilo WoW/Diablo).
 Genera cada ítem como UNA imagen separada, en estilo consistente.
 
 REGLAS TÉCNICAS (obligatorias para todas):
@@ -126,7 +126,7 @@ Los PNG finales se guardan bajo `Assets/Icons/` por dominio; **no se dejan suelt
 | Asset | Nodo Pencil / archivo | Roblox |
 |---|---|---|
 | Icon_UI_death_death | `Assets/Icons/UI/Death/Icon_UI_death_death.png` | (pendiente) |
-| Icon_UI_death_revive | `Assets/Icons/UI/Death/Icon_UI_death_revive.png` | (pendiente) |
+| Icon_UI_death_revive | `Assets/Icons/UI/Death/Icon_UI_death_revive.png` | `rbxassetid://71949596707940` (Decavii) |
 | Icon_UI_death_revive_off | `Assets/Icons/UI/Death/Icon_UI_death_revive_off.png` | (pendiente) |
 | Icon_UI_death_revive_spent | `Assets/Icons/UI/Death/Icon_UI_death_revive_spent.png` | (pendiente) |
 | Icon_UI_death_robux | `Assets/Icons/UI/Death/Icon_UI_death_robux.png` | (pendiente) |
@@ -353,3 +353,19 @@ Icono para el botón desplegable/drawer del micromenú (`Icon_Menu_drawer.png`, 
 |---|---|---|---|---|---|
 | `Icon_Menu_drawer` | Icono | Botón drawer / menú desplegable del micromenú | `Assets/Icons/UI/Menu/Icon_Menu_drawer.png` | Producción propia asistida con IA; interno Vandrheim | `rbxassetid://133130147824614` |
 | `Icon_Menu_camera_lock` | Icono | Botón de mira / fijar cámara (camera lock) | `Assets/Icons/UI/Menu/Icon_Menu_camera_lock.png` | Producción propia asistida con IA; interno Vandrheim | `rbxassetid://109768051296013` |
+
+## TORRE DEL CUERNO ROTO · ICONOS Y BODY SKIN · 2026-12-02
+
+Iconos épicos del Trofeo del Cuerno Roto y las Reliquias de los Nueve, más el body skin R15 del trofeo. PNG 512×512 RGBA transparente para iconos; body skin R15 585×559 con máscara alfa. IDs subidos a Roblox y registrados.
+
+| assetId | Tipo | Uso | Archivo local | Creador | rbxassetid |
+|---|---|---|---|---|---|
+| `Icon_Item_tower_horn_chest` | Icono | Pecho del Cuerno Roto (R6.74) | `Assets/Icons/Items/Armor/TowerHorn/Icon_Item_tower_horn_chest.png` | Decavii | `rbxassetid://85430968642698` |
+| `Icon_Item_tower_horn_gloves` | Icono | Guantes del Cuerno Roto (R6.74) | `Assets/Icons/Items/Armor/TowerHorn/Icon_Item_tower_horn_gloves.png` | Decavii | `rbxassetid://116775661928490` |
+| `Icon_Item_tower_horn_legs` | Icono | Pantalón del Cuerno Roto (R6.74) | `Assets/Icons/Items/Armor/TowerHorn/Icon_Item_tower_horn_legs.png` | Decavii | `rbxassetid://83979970244191` |
+| `Icon_Item_relic_nine_collar` | Icono | Gargantilla de los Nueve (R6.75) | `Assets/Icons/Items/Accessories/ReliquiasNueve/Icon_Item_relic_nine_collar.png` | Decavii | `rbxassetid://106736343991425` |
+| `Icon_Item_relic_nine_ring_atk` | Icono | Anillo del Filo Nueve ATK (R6.75) | `Assets/Icons/Items/Accessories/ReliquiasNueve/Icon_Item_relic_nine_ring_atk.png` | Decavii | `rbxassetid://125645384466323` |
+| `Icon_Item_relic_nine_ring_matk` | Icono | Anillo del Sello Nueve MATK (R6.75) | `Assets/Icons/Items/Accessories/ReliquiasNueve/Icon_Item_relic_nine_ring_matk.png` | Decavii | `rbxassetid://108047019730486` |
+| `tower_horn_classic_shirt_r15_v4` | Body Skin R15 | Camisa del Trofeo del Cuerno Roto (R6.74) | `Assets/Clothing/EST-57-TowerHorn/tower_horn_classic_shirt_r15_v4.png` | Decavii | `rbxassetid://119959578259450` |
+| `tower_horn_classic_pants_r15_v4` | Body Skin R15 | Pantalón del Trofeo del Cuerno Roto (R6.74) | `Assets/Clothing/EST-57-TowerHorn/tower_horn_classic_pants_r15_v4.png` | Decavii | `rbxassetid://120164500692142` |
+

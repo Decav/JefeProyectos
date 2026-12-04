@@ -3,7 +3,7 @@
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Items / Torre del Cuerno Roto / Recompensa diaria
 **Prioridad:** Alta — segunda recompensa de la torre y joyería épica tradeable
-**Estado:** Creada — lista para RC
+**Estado:** Lista para RC — iconos IDs registrados
 **Tipo:** Set épico de joyería + loot de cofre (dev)
 **Fase GDD:** Items / Endgame / Torre
 **Depende de:** HU-R6.68 (torre y cofre del piso 4), HU-R6.74 (precedente de set y `setAffixRule`), `InventoryService`, `ItemConfig`, `LootService`, `DataService`, `SET_BONUSES`, `NotificationService`
@@ -51,6 +51,14 @@ Todas las piezas son **épicas**, levelReq **12**, `setId = "relic_nine"` y **tr
 | `relic_nine_collar` | Gargantilla de los Nueve | MaxHP 25 ±4 · DEF 4 ±1 · MDEF 3 ±1 | MaxHP 30 ±8 | CRIT 5% ±2% |
 | `relic_nine_ring_atk` | Anillo del Filo Nueve | ATK 8 ±2 · MaxHP 15 ±3 | DEF 8 ±2 | CRIT 5% ±2% |
 | `relic_nine_ring_matk` | Anillo del Sello Nueve | MATK 8 ±2 · MaxHP 15 ±3 | DEF 8 ±2 | CRIT 5% ±2% |
+
+**Iconos registrados (EST-57):**
+
+| Template | iconId |
+|---|---|
+| `relic_nine_collar` | `rbxassetid://106736343991425` |
+| `relic_nine_ring_atk` | `rbxassetid://125645384466323` |
+| `relic_nine_ring_matk` | `rbxassetid://108047019730486` |
 
 Reglas:
 
@@ -211,6 +219,7 @@ setAffixRule = {
 * Bono de 2 piezas.
 * Cofre del piso 4 diario con 60% de set, 40% loot normal, sin smart loot.
 * Tradeable y anti-abuso.
+* `iconId` registrados de collar y anillos.
 * QA PC/móvil y regresión.
 
 #### No incluye
@@ -231,6 +240,7 @@ setAffixRule = {
 * [ ] Bono 2 piezas funcionando y visible en tooltip.
 * [ ] Cofre del piso 4 diario con 60% de set, 40% loot normal y duplicados posibles.
 * [ ] Joyería tradeable; trade/venta/subasta permitidos.
+* [ ] `iconId` de collar, anillo ATK y anillo MATK aplicados en loot/tooltip.
 * [ ] Sin doble claim por rejoin/servidor; mochila llena no pierde la tirada.
 * [ ] QA PC/móvil y regresión de torre/economía.
 * [ ] El dev prepara el RC desde esta HU antes de programar (DEV_PROMPT).
