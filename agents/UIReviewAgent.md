@@ -8,7 +8,7 @@
 | :--------------------- | :----------------- | :-------------------- |
 | **Claude (Anthropic)** | **Claude Haiku 5.5** | `haiku`, esfuerzo `xhigh` (Extra) |
 | **Codex** | **GPT Luna** | `luna`, esfuerzo `max` |
-| **Antigravity** | **Gemini Flash Medium** | `medium` (Flash Medium) |
+| **Antigravity** | **Gemini Hydrogen Low** | `low` (Hydrogen Low) |
 
 ---
 

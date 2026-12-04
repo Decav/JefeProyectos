@@ -8,7 +8,7 @@
 | :--- | :--- | :--- |
 | **Claude (Anthropic)** | **Claude Haiku 5.5** | `haiku`, esfuerzo `xhigh` (Extra) |
 | **Codex** | **GPT Luna** | `luna`, esfuerzo `max` |
-| **Antigravity** | **Gemini Flash High** | `high` (Flash High) |
+| **Antigravity** | **Gemini Hydrogen Medium** | `medium` (Hydrogen Medium) |
 
 > **Perfil de costo:** el aprobador usa el modelo y esfuerzo de esta tabla. Su control principal es auditar la evidencia de los dictámenes y reejecutar reproducciones, no razonar sobre el código desde cero.
 

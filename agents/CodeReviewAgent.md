@@ -8,7 +8,7 @@
 | :--------------------- | :----------------- | :-------------------- |
 | **Claude (Anthropic)** | **Claude Haiku 5.5** | `haiku`, esfuerzo `xhigh` (Extra) |
 | **Codex** | **GPT Luna** | `luna`, esfuerzo `max` |
-| **Antigravity** | **Gemini Flash Medium** | `medium` (Flash Medium) |
+| **Antigravity** | **Gemini Hydrogen Low** | `low` (Hydrogen Low) |
 
 > **Perfil de costo:** los revisores usan el modelo y esfuerzo de esta tabla. Su fiabilidad no depende del tamaño del modelo sino de la ejecución real y la evidencia que exige `REVIEW-PROTOCOL.md`: un dictamen sin evidencia de ejecución es inválido. Si es posible, usar una familia de modelos distinta a la del `BuilderAgent`.
 

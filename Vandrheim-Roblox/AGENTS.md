@@ -36,10 +36,10 @@ Este proyecto opera bajo el ecosistema **SDD con revisión adversarial** (especi
 
 ## 2. Cómo operan los Agentes SDD sobre `Vandrheim-Roblox`
 
-**Perfil de modelos por rol (definido en [`../AGENTS.md`](../AGENTS.md)):** SpecAgent: Claude `Opus` low | Codex `GPT Sol` low | Antigravity `Hydrogen High`. BuilderAgent: Claude `Sonnet` medium | Codex `GPT Terra` medium | Antigravity `Hydrogen Medium`. Revisores: Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Flash Medium`. ApproverAgent: Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Flash High`. Se recomienda que revise una familia de modelos distinta a la que construyó.
+**Perfil de modelos por rol (definido en [`../AGENTS.md`](../AGENTS.md)):** SpecAgent: Claude `Opus` low | Codex `GPT Sol` low | Antigravity `Neon Low`. BuilderAgent: Claude `Sonnet` medium | Codex `GPT Terra` medium | Antigravity `Hydrogen Medium`. Revisores: Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Hydrogen Low`. ApproverAgent: Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Hydrogen Medium`. Se recomienda que revise una familia de modelos distinta a la que construyó.
 
 ### Etapa 1 — `SpecAgent` ([`../agents/SpecAgent.md`](../agents/SpecAgent.md))
-- **Modelo:** Claude `Opus` low | Codex `GPT Sol` low | Antigravity `Hydrogen High`
+- **Modelo:** Claude `Opus` low | Codex `GPT Sol` low | Antigravity `Neon Low`
 - **Procedimiento obligatorio:**
   1. Leer en Studio `Workspace.DevelopmentStandard.DEV_PROMPT`, `PROJECT_ARCHITECTURE` y `DEVELOPER_GUIDE`, y en el proyecto local la HU asignada (`HU/`) y [`GDD_ROBLOX_MVP.md`](./GDD_ROBLOX_MVP.md) / [`SKILLS_CATALOG.md`](./SKILLS_CATALOG.md) cuando corresponda.
   2. Abrir y leer en Studio únicamente las páginas `Architecture.<Dominio>` y `Schemas.<Dominio>` relacionadas con la tarea, más los scripts reales involucrados en el DataModel (`ServerScriptService`, `ReplicatedStorage`, `StarterPlayerScripts`, `StarterGui`).
@@ -69,7 +69,7 @@ Este proyecto opera bajo el ecosistema **SDD con revisión adversarial** (especi
 ---
 
 ### Etapa 3 — Revisión Adversarial en Studio (Informan a `ApproverAgent`)
-- **Modelo de los revisores:** Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Flash Medium`.
+- **Modelo de los revisores:** Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Hydrogen Low`.
 - **Mandato:** cada revisor sigue [`../agents/REVIEW-PROTOCOL.md`](../agents/REVIEW-PROTOCOL.md): asume que el código está roto, **lo ejecuta** y entrega un dictamen con **registro de ataques** y evidencia de reproducción. Lo que no pueda ejecutar queda `[NO VERIFICADO]` y bloquea la aprobación. Leen [`../agents/BUGS-HISTORICOS.md`](../agents/BUGS-HISTORICOS.md) antes de empezar.
 - **Revisores activos en Vandrheim:** En Vandrheim solo se usan **dos revisores**: `CodeReviewAgent` (siempre; además ejecuta los `CA-XX` y recorre los flujos y estados de la funcionalidad) y `UIReviewAgent` (solo si el cambio toca interfaz visual). `SecurityReviewAgent`, `ReliabilityReviewAgent` y `UXReviewAgent` no se activan en este proyecto; el PO puede pedirlos puntualmente para una tarea concreta.
 - **Nivel de revisión (S / M / L):** el `SpecAgent` lo propone en el RC y el `BuilderAgent` lo confirma en el Manifiesto (ver [`../agents/REVIEW-PROTOCOL.md`](../agents/REVIEW-PROTOCOL.md), sección 9.1). En nivel **S** (como quitar un elemento de HUD o ajustar un valor de config) basta `CodeReviewAgent` y la verificación del PO en Play puede cerrar los `CA-XX` que dependan de ver la interfaz real. En **M** y **L** se suma `UIReviewAgent` si hay interfaz. Mínimos de ataques: S 4, M 6, L 10.
@@ -86,7 +86,7 @@ Este proyecto opera bajo el ecosistema **SDD con revisión adversarial** (especi
 ---
 
 ### Etapa 4 — `ApproverAgent` ([`../agents/ApproverAgent.md`](../agents/ApproverAgent.md))
-- **Modelo:** Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Flash High`.
+- **Modelo:** Claude `Haiku` Extra | Codex `GPT Luna` Max | Antigravity `Hydrogen Medium`.
 - **Acción:**
   - Verifica que corrieron los revisores activos (`CodeReviewAgent` y, si hay interfaz, `UIReviewAgent`), **audita la calidad de cada dictamen** (rechaza los que no tengan registro de ataques o evidencia de ejecución) y reejecuta reproducciones por muestreo según el nivel (S: 1 ataque; M: 2 más uno propio; L: uno por dictamen más uno propio).
   - Deduplica hallazgos y resuelve conflictos contra el `rcNNN` y `Workspace.DevelopmentStandard`. **No puede descartar un hallazgo con evidencia.**

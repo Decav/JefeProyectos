@@ -181,7 +181,7 @@ El nivel mide el tamaño y el riesgo del cambio y fija cuánta revisión corresp
 
 ## 10. Modelo
 
-Los revisores usan un perfil de costo reducido: Claude `haiku` esfuerzo `xhigh` (Extra), Codex `luna` esfuerzo `max`, Antigravity Flash Medium. El aprobador usa Claude `haiku` esfuerzo `xhigh`, Codex `luna` esfuerzo `max`, Antigravity Flash High. La fiabilidad de la revisión descansa en la **ejecución real y la evidencia** exigidas por este protocolo, no en la potencia del modelo: un dictamen sin ataques ejecutados es inválido sea cual sea el modelo. Si es posible, conviene que revise una **familia de modelos distinta** a la que construyó, para no compartir puntos ciegos.
+Los revisores usan un perfil de costo reducido: Claude `haiku` esfuerzo `xhigh` (Extra), Codex `luna` esfuerzo `max`, Antigravity Hydrogen Low. El aprobador usa Claude `haiku` esfuerzo `xhigh`, Codex `luna` esfuerzo `max`, Antigravity Hydrogen Medium. La fiabilidad de la revisión descansa en la **ejecución real y la evidencia** exigidas por este protocolo, no en la potencia del modelo: un dictamen sin ataques ejecutados es inválido sea cual sea el modelo. Si es posible, conviene que revise una **familia de modelos distinta** a la que construyó, para no compartir puntos ciegos.
 
 **Escalamiento por riesgo:** en cambios que toquen perfil o DataStore, pagos, saldos, permisos o concurrencia crítica, el usuario puede subir a los revisores `SecurityReviewAgent` y `ReliabilityReviewAgent` a un modelo de mayor nivel (Claude `sonnet`) para esa tarea.
 
