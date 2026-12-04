@@ -64,7 +64,7 @@ Esta HU reemplaza los puntos correspondientes de R6.62 y R6.57, sin cambiar la e
 * Se consume con el flujo normal de `DeathPanel`/`RequestRespawn`; no crea un sistema de revive nuevo.
 * Si toda la party está caída y nadie tiene revives, la run termina; la carta no rescata a la party entera.
 * Icono: reutilizar `Icon_UI_death_revive` (existente); sin arte nuevo.
-* Texto de carta: “Vida extra — +1 resurrección en esta run (máx. +3)”.
+* Texto de carta: “Vida extra +1 resurrección en esta run (máx. +3)”.
 * No aparece en la primera oleada ni antes de la oleada 5; solo en los hitos de cartas.
 
 #### 3. Cash-out con “cobrar y continuar”

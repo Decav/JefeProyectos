@@ -1,4 +1,4 @@
-﻿# HU-R6.71: Diarias del Colmillo y fuegos fatuos
+# HU-R6.71: Diarias del Colmillo y fuegos fatuos
 
 **Proyecto:** Vandrheim (Roblox MVP)
 **Épica:** Mundo / Retención / Facción Colmillo
